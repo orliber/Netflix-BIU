@@ -33,6 +33,7 @@ set(HEADERS
         src/Commands/recommend.h
         src/Commands/recommendAlgo.h
         src/objects/User.h
+        src/Menus/SocketMenu.cpp
 )
 
 # Add the executable
