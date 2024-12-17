@@ -1,18 +1,24 @@
-#ifndef MY_TEST_PATCH_H
-#define MY_TEST_PATCH_H
+#ifndef PATCH_H
+#define PATCH_H
 
+#include <vector>
 #include <string>
 #include "Interfaces/ICommand.h"
+#include "Menus/IMenu.h"
 
+// 'recommend' class that implements the ICommand interface
 class patch : public ICommand {
 public:
-    patch();
+    // Constructor that accepts a reference to an IMenu instance
+    explicit patch(IMenu& menu);
 
-    // Execute function now includes the socket for client communication
-    void execute(std::string s, int clientSocket) override;
+    // Overridden execute method from ICommand interface
+    // Takes a string 's' as input, processes it and provides recommendations
+    void execute(std::string s) override;
 
-    // Input validation method
-    void validateString(std::string s);
+
+private:
+    IMenu& m_menu; // Reference to an IMenu instance, used for interacting with the user interface
 };
 
-#endif // MY_TEST_PATCH_H
+#endif //RECOMMENDATIONSYSTEM_RECOMMEND_H

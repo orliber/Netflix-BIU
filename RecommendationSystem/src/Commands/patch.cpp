@@ -1,50 +1,49 @@
-#include <sys/socket.h>  // For send()
-#include <cstring>       // For strlen()
-#include "Commands/patch.h"
+#include "patch.h"
+#include <sstream>
+#include <iostream>
 #include "Data/DataManager.h"
+#include "add.h"
 
-// Executes the 'PATCH' command and communicates via the socket
-void patch::execute(std::string s, int clientSocket) {
-    std::string response;
+// Constructor definition for the 'patch' class
+patch::patch(IMenu& menu) : m_menu(menu) {}
 
+void patch::execute(std::string s) {
+    // Create an 'add' object for validation and execution (reuse add command if needed)
+    add addCommand;
+
+    // Validate the input string
     try {
-        // Validate input string
-        validateString(s);
+        addCommand.validateString(s); // This handles validation of the input
     } catch (const std::invalid_argument& e) {
-        // Send a "400 Bad Request" response
-        response = "400 Bad Request\n";
-        send(clientSocket, response.c_str(), response.size(), 0);
+        std::cout << e.what() << std::endl;
+        m_menu.displayBadRequestError("400 Bad Request");
         return;
     }
 
+    // Extract the user ID from the input string
     DataManager& data_manager = DataManager::getInstance();
     std::istringstream iss(s);
     int userID;
     iss >> userID;
 
-    std::vector<int> movieIDs;
-    int movieID;
-    while (iss >> movieID) {
-        movieIDs.push_back(movieID);
-    }
-
     // Check if the user exists
     if (!data_manager.hasUser(userID)) {
-        response = "409 Conflict: User does not exist\n";
-        send(clientSocket, response.c_str(), response.size(), 0);
+        std::cout << "User not found." << std::endl;
+        m_menu.displayLogicError("404 Not Found");
         return;
     }
 
-    // Check if all movies exist
-    for (int movieID : movieIDs) {
-        if (!data_manager.hasMovie(movieID)) {
-            response = "409 Conflict: Movie ID " + std::to_string(movieID) + " does not exist\n";
-            send(clientSocket, response.c_str(), response.size(), 0);
-            return;
-        }
+    // Use a try-catch block only around the 'execute' method of add
+    try {
+        // Update the user and movie data (the actual patch operation)
+        addCommand.execute(s);
+    } catch (const std::exception& e) {
+        // Catch any exceptions that may arise during the execution of the patch command
+        std::cout << "Error executing patch command: " << e.what() << std::endl;
+        m_menu.displayBadRequestError("400 Bad Request");
+        return;
     }
 
-    // If validation passes, reuse the 'add' command logic
-    add addCommand;
-    addCommand.execute(s, clientSocket);
+    // Success response
+    m_menu.displayMessage("204 No Content");
 }
