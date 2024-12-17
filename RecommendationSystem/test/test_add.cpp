@@ -1,10 +1,12 @@
 #include "gtest/gtest.h"
-#include "objects/User.h"
-#include "Commands/add.h"
-#include "DataManage/FilePersistence.h"
-#include "DataManage/DataManager.h"
+#include "../src/objects/User.h"
+#include "../src/Commands/add.h"
+#include "../src/Data/FilePersistence.h"
+#include "../src/Data//DataManager.h"
+#include "../src/Interfaces/IPersistence.h"
 #include <algorithm>  // For std::sort
 #include <filesystem>
+#include "../src/objects/Movie.h"
 
 
 namespace fs = std::filesystem;

@@ -5,9 +5,9 @@
 #include <filesystem>
 #include <fstream>
 #include <gtest/gtest.h>
-#include "Interfaces/IPersistence.h"
-#include "DataManage/FilePersistence.h"
-#include "DataManage/DataManager.h"
+#include "../src/Interfaces/IPersistence.h"
+#include "../src/Data/FilePersistence.h"
+#include "../src/Data/DataManager.h"
 namespace fs = std::filesystem;
 const fs::path BASE_DIR = fs::path("test") / "test_data";
 
@@ -100,7 +100,7 @@ TEST(Persistence, Save) {
 
 // Test the load method
 TEST(Persistence, Load) {
-    std::string data_dir = BASE_DIR / "load";
+    std::filesystem::path data_dir = BASE_DIR / "load";
     DataManager& data_manager = DataManager::getInstance();
     data_manager.reset();
     IPersistence* persistence = new FilePersistence(data_dir);
