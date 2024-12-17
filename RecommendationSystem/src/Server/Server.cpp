@@ -21,7 +21,7 @@ void Server::handleClient(int clientSocket) {
     char buffer[BUFFER_SIZE] = {0};
 
     while (true) {
-        int bytesRead = read(clientSocket, buffer, BUFFER_SIZE);
+        int bytesRead = recv(clientSocket, buffer, BUFFER_SIZE, 0);
         if (bytesRead <= 0) {
             std::cout << "Client " << clientSocket << " disconnected.\n";
             close(clientSocket);
