@@ -1,0 +1,17 @@
+# Use Python base image since the client is written in Python
+FROM python:3.9-slim
+
+# Set the working directory in the container
+WORKDIR /usr/src/RecommendationSystem
+
+# Copy the entire project into the container
+COPY . .
+
+# Set the working directory to where the client class is located
+WORKDIR /usr/src/RecommendationSystem/src/objects
+
+# Command to run the Python client, using ENTRYPOINT to run the script
+ENTRYPOINT ["python", "Client.py"]
+
+# Command to pass default arguments (can be overridden at runtime)
+CMD ["server_ip_address", "server_port"]
