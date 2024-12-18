@@ -1,0 +1,32 @@
+# Use GCC as the base image to compile C++ code
+FROM gcc:latest
+
+# Install essential dependencies for building the C++ server
+RUN apt-get update && apt-get install -y \
+    cmake \
+    make \
+    g++ \
+    libboost-all-dev && \
+    rm -rf /var/lib/apt/lists/*
+
+# Set the working directory inside the container
+WORKDIR /usr/src/RecommendationSystem
+
+# Copy the project files into the container
+COPY . .
+
+# Build the server
+WORKDIR /usr/src/RecommendationSystem/Server
+RUN mkdir -p build && cd build && cmake .. && make
+
+# Ensure the binary is executable
+RUN chmod +x /usr/src/RecommendationSystem/Server/build/RecommendationSystem
+
+# Expose the port the server will be listening on
+EXPOSE 8100
+
+# Set the ENTRYPOINT to run the server
+ENTRYPOINT ["/usr/src/RecommendationSystem/Server/build/RecommendationSystem"]
+
+# Default command to run the server, can be overridden by the docker run command
+CMD ["127.0.0.1", "8100"]
