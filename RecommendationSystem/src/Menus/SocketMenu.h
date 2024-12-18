@@ -4,18 +4,15 @@
 #include <iostream>
 #include <string>
 #include <vector>
-#include <winsock2.h> // For Winsock functions (Windows)
+#include "IMenu.h"
 
-class SocketMenu {
+class SocketMenu : public IMenu{
 public:
     // Constructor that accepts the client socket number (integer)
     SocketMenu(int clientSocket);
 
     // Method to prompt the user for a command and read the input from the socket
     int nextCommand();
-
-    // Method to display an error message to the user
-    void displayError(const std::string& message);
 
     // Method to return the last input received from the user (over socket)
     const std::string& getLastInput() const;
@@ -25,6 +22,12 @@ public:
 
     // Method to display a list of movie IDs (represented as integers)
     void displayMovieList(const std::vector<int>& movies);
+
+    // Method to display a logic error message to the user
+    void displayLogicError(const std::string& message) override;
+
+// Method to display a bad request error message to the user
+    void displayBadRequestError(const std::string& message) override;
 
 private:
     int m_socket;            // Socket number (integer) for communication
