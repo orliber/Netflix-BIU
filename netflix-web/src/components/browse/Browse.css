@@ -110,6 +110,12 @@
   text-shadow: 0 6px 40px rgba(0, 0, 0, 0.5);
 }
 
+/* Long titles get a smaller size so they fit in full instead of being cut off */
+.billboard-title.long {
+  font-size: clamp(40px, min(5.2vw, 7.6vh), 84px);
+  -webkit-line-clamp: 3;
+}
+
 .billboard-meta {
   display: flex;
   flex-wrap: wrap;
@@ -985,7 +991,7 @@
 @media (max-width: 1100px) {
   .home { --cards: 4; }
   .search-page { --cards: 3; }
-  .billboard-inner { grid-template-columns: 1fr; }
+  .billboard-inner { grid-template-columns: minmax(0, 1fr); }
   .billboard-poster { display: none; }
 }
 

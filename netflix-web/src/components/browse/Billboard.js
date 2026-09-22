@@ -36,7 +36,7 @@ export default function Billboard({ movies }) {
           <span className="billboard-kicker">
             <span className="kicker-mark">N</span> Featured film
           </span>
-          <h1 className="billboard-title">{movie.name}</h1>
+          <h1 className={`billboard-title ${movie.name.length > 18 ? 'long' : ''}`}>{movie.name}</h1>
           <div className="billboard-meta">
             <span className="billboard-year">{movieYear(movie)}</span>
             <span className="badge badge-age">{movie.age}+</span>

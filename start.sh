@@ -79,7 +79,7 @@ echo "  Admin:  admin@example.com / admin123"
 echo "  Stop:   ./start.sh --stop"
 
 if [[ "$(uname)" == "Darwin" ]]; then
-  open "$APP_URL"
+  [[ -n "${NO_OPEN:-}" ]] || open "$APP_URL"
 elif command -v xdg-open >/dev/null; then
   xdg-open "$APP_URL" >/dev/null 2>&1 || true
 fi
