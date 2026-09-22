@@ -96,3 +96,10 @@ fabric.properties
 **/config**
 
 /MainApi/public/*
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

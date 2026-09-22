@@ -7,7 +7,8 @@ COPY test.py /app/
 COPY requirements.txt /app/
 
 # Copy images and videos directories
-COPY images /app/images
+COPY catalog/movies.json /app/catalog/movies.json
+COPY catalog/images /app/catalog/images
 COPY videos /app/videos
 
 # Install Python dependencies

@@ -1,5 +1,5 @@
 const { request } = require('express');
-const { createMovie, getMovieById, deleteMovieById, replaceMovieById, getMoviesByPromotedCategories } = require('../services/movie');
+const { createMovie, getMovieById, deleteMovieById, replaceMovieById, getMoviesByPromotedCategories, getAllMovies } = require('../services/movie');
 const recommendationService = require('../services/recommendation')
 // Create a new movie
 const createMovieController = async (req, res) => {
@@ -24,6 +24,13 @@ const createMovieController = async (req, res) => {
 
 const getMovies = async (req, res) => {
     try {
+        // Admins can ask for the full catalog (?all=true), e.g. for the dashboard
+        if (req.query.all === 'true') {
+            if (!req.admin) {
+                return res.status(403).json({ message: 'Admin access required' });
+            }
+            return res.status(200).json({ movies: await getAllMovies() });
+        }
         const movies = await getMoviesByPromotedCategories(req.userId);
         res.status(200).json({ movies });
     } catch (error) {

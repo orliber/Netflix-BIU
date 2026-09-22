@@ -1,0 +1,896 @@
+{
+  "rows": [
+    {
+      "id": "trending",
+      "name": "Trending Now",
+      "promoted": true
+    },
+    {
+      "id": "action",
+      "name": "Action & Adventure",
+      "promoted": true
+    },
+    {
+      "id": "scifi",
+      "name": "Sci-Fi & Fantasy",
+      "promoted": true
+    },
+    {
+      "id": "comedy",
+      "name": "Comedies",
+      "promoted": true
+    },
+    {
+      "id": "drama",
+      "name": "Dramas",
+      "promoted": true
+    },
+    {
+      "id": "thriller",
+      "name": "Thrillers",
+      "promoted": true
+    },
+    {
+      "id": "horror",
+      "name": "Horror",
+      "promoted": true
+    },
+    {
+      "id": "family",
+      "name": "Animation & Family",
+      "promoted": true
+    },
+    {
+      "id": "crime",
+      "name": "Crime Movies",
+      "promoted": true
+    },
+    {
+      "id": "romance",
+      "name": "Romance",
+      "promoted": false
+    },
+    {
+      "id": "acclaimed",
+      "name": "Award-Winning Films",
+      "promoted": true
+    }
+  ],
+  "films": [
+    {
+      "wiki": "Oppenheimer (film)",
+      "rows": [
+        "trending",
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "The story of J. Robert Oppenheimer, the physicist who led the race to build the atomic bomb, and the political reckoning that followed."
+    },
+    {
+      "wiki": "Barbie (film)",
+      "rows": [
+        "trending",
+        "comedy"
+      ],
+      "logline": "Life in Barbieland is perfect until Barbie starts having unsettling thoughts, sending her and Ken on an eye-opening trip to the real world."
+    },
+    {
+      "wiki": "Dune: Part Two",
+      "rows": [
+        "trending",
+        "scifi",
+        "action"
+      ],
+      "logline": "Paul Atreides unites with Chani and the Fremen on a path of revenge against the conspirators who destroyed his family."
+    },
+    {
+      "wiki": "Dune (2021 film)",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "logline": "When his noble family is handed control of the desert planet Arrakis, young Paul Atreides is pulled into a deadly struggle over the galaxy's most precious resource."
+    },
+    {
+      "wiki": "Everything Everywhere All at Once",
+      "rows": [
+        "trending",
+        "scifi",
+        "acclaimed"
+      ],
+      "logline": "An overwhelmed laundromat owner discovers she must connect with versions of herself across parallel universes to stop a threat to the multiverse."
+    },
+    {
+      "wiki": "Top Gun: Maverick",
+      "rows": [
+        "trending",
+        "action"
+      ],
+      "logline": "Decades after flight school, Pete \"Maverick\" Mitchell returns to train an elite group of Top Gun graduates for a near-impossible mission."
+    },
+    {
+      "wiki": "Spider-Man: Across the Spider-Verse",
+      "rows": [
+        "trending",
+        "family",
+        "action"
+      ],
+      "logline": "Miles Morales is catapulted across the multiverse, where he meets a society of Spider-People sworn to protect its very existence."
+    },
+    {
+      "wiki": "John Wick: Chapter 4",
+      "rows": [
+        "action"
+      ],
+      "logline": "With a price on his head, John Wick takes his fight against the High Table global, from Osaka to Berlin to Paris."
+    },
+    {
+      "wiki": "Killers of the Flower Moon (film)",
+      "rows": [
+        "crime",
+        "drama"
+      ],
+      "logline": "In 1920s Oklahoma, members of the oil-rich Osage Nation are murdered one by one, drawing the attention of the newly formed FBI."
+    },
+    {
+      "wiki": "Poor Things (film)",
+      "rows": [
+        "comedy",
+        "acclaimed"
+      ],
+      "logline": "Brought back to life by an unorthodox scientist, Bella Baxter runs off on a whirlwind adventure across continents, hungry for experience."
+    },
+    {
+      "wiki": "The Batman (film)",
+      "rows": [
+        "action",
+        "crime"
+      ],
+      "logline": "In his second year fighting crime, Batman follows a sadistic killer's trail of clues into the corruption at the heart of Gotham City."
+    },
+    {
+      "wiki": "Mad Max: Fury Road",
+      "rows": [
+        "action",
+        "acclaimed"
+      ],
+      "logline": "In a post-apocalyptic wasteland, Max joins the rebel warrior Furiosa as she flees a tyrant across the desert in a war rig."
+    },
+    {
+      "wiki": "The Dark Knight",
+      "rows": [
+        "action",
+        "crime",
+        "acclaimed"
+      ],
+      "logline": "Batman, Commissioner Gordon and District Attorney Harvey Dent take on Gotham's mob, until a criminal mastermind called the Joker unleashes chaos."
+    },
+    {
+      "wiki": "Gladiator (2000 film)",
+      "rows": [
+        "action",
+        "drama"
+      ],
+      "logline": "Betrayed and enslaved, a Roman general fights his way through the arenas to seek revenge on the corrupt emperor who murdered his family."
+    },
+    {
+      "wiki": "Mission: Impossible – Fallout",
+      "rows": [
+        "action"
+      ],
+      "logline": "After a mission goes wrong, Ethan Hunt and his IMF team race against time to recover stolen plutonium before it falls into the wrong hands."
+    },
+    {
+      "wiki": "John Wick (film)",
+      "rows": [
+        "action"
+      ],
+      "logline": "A retired hitman comes out of retirement to track down the gangsters who took everything from him."
+    },
+    {
+      "wiki": "Die Hard",
+      "rows": [
+        "action"
+      ],
+      "logline": "NYPD cop John McClane is the only hope for hostages when terrorists seize a Los Angeles skyscraper on Christmas Eve."
+    },
+    {
+      "wiki": "Raiders of the Lost Ark",
+      "rows": [
+        "action"
+      ],
+      "logline": "Archaeologist Indiana Jones races the Nazis around the globe to find the legendary Ark of the Covenant."
+    },
+    {
+      "wiki": "The Matrix",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "logline": "A hacker learns that the world he knows is a simulation and joins a rebellion against the machines that built it."
+    },
+    {
+      "wiki": "Avengers: Endgame",
+      "rows": [
+        "action",
+        "scifi"
+      ],
+      "logline": "After Thanos wipes out half of all life, the remaining Avengers assemble one last time to undo the damage."
+    },
+    {
+      "wiki": "Black Panther (film)",
+      "rows": [
+        "action"
+      ],
+      "logline": "T'Challa returns home to the hidden, technologically advanced nation of Wakanda to take the throne, only to face a challenger from his past."
+    },
+    {
+      "wiki": "Inception",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "logline": "A thief who steals secrets from people's dreams is offered a chance at redemption: plant an idea in a target's mind."
+    },
+    {
+      "wiki": "Interstellar (film)",
+      "rows": [
+        "scifi",
+        "drama"
+      ],
+      "logline": "With Earth becoming uninhabitable, a former pilot leads a team of explorers through a wormhole in search of a new home for humanity."
+    },
+    {
+      "wiki": "Blade Runner 2049",
+      "rows": [
+        "scifi"
+      ],
+      "logline": "A young blade runner uncovers a long-buried secret that leads him to track down Rick Deckard, missing for thirty years."
+    },
+    {
+      "wiki": "Arrival (film)",
+      "rows": [
+        "scifi",
+        "drama"
+      ],
+      "logline": "When mysterious spacecraft touch down around the world, a linguist is recruited to find a way to communicate with the visitors."
+    },
+    {
+      "wiki": "The Martian (film)",
+      "rows": [
+        "scifi"
+      ],
+      "logline": "Stranded alone on Mars and presumed dead, an astronaut must use his wits and science to survive until rescue."
+    },
+    {
+      "wiki": "Gravity (2013 film)",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "logline": "Two astronauts are left adrift in orbit after debris destroys their space shuttle, with oxygen running out."
+    },
+    {
+      "wiki": "Ex Machina (film)",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "logline": "A young programmer is invited to a reclusive CEO's remote estate to test whether a humanoid AI is truly conscious."
+    },
+    {
+      "wiki": "Her (2013 film)",
+      "rows": [
+        "romance",
+        "scifi"
+      ],
+      "logline": "A lonely writer develops an unlikely relationship with an intelligent operating system designed to meet his every need.",
+      "age": 16
+    },
+    {
+      "wiki": "Alien (film)",
+      "rows": [
+        "horror",
+        "scifi"
+      ],
+      "logline": "The crew of a commercial spaceship answers a distress call and brings aboard a deadly lifeform."
+    },
+    {
+      "wiki": "Star Wars (film)",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "logline": "A farm boy joins a Jedi Knight, a smuggler and a rebel princess to rescue the galaxy from the Empire's planet-destroying Death Star.",
+      "title": "Star Wars: A New Hope"
+    },
+    {
+      "wiki": "Back to the Future",
+      "rows": [
+        "scifi",
+        "comedy",
+        "family"
+      ],
+      "logline": "Teenager Marty McFly is accidentally sent back to 1955 in a time-traveling DeLorean and must make sure his parents fall in love."
+    },
+    {
+      "wiki": "The Lord of the Rings: The Fellowship of the Ring",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "logline": "A humble hobbit and eight companions set out on a perilous journey to destroy a powerful ring and save Middle-earth."
+    },
+    {
+      "wiki": "Avatar (2009 film)",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "logline": "A paralyzed Marine sent to the moon Pandora is torn between following orders and protecting the world he has come to call home."
+    },
+    {
+      "wiki": "Jurassic Park (film)",
+      "rows": [
+        "scifi",
+        "action",
+        "family"
+      ],
+      "logline": "A theme park of cloned dinosaurs goes terribly wrong when the power fails during a preview tour."
+    },
+    {
+      "wiki": "Terminator 2: Judgment Day",
+      "rows": [
+        "action",
+        "scifi"
+      ],
+      "logline": "A reprogrammed Terminator is sent back in time to protect young John Connor from a more advanced, shape-shifting killer."
+    },
+    {
+      "wiki": "The Grand Budapest Hotel",
+      "rows": [
+        "comedy",
+        "acclaimed"
+      ],
+      "logline": "A legendary hotel concierge and his loyal lobby boy are caught up in the theft of a priceless painting and a family fortune."
+    },
+    {
+      "wiki": "Superbad",
+      "rows": [
+        "comedy"
+      ],
+      "logline": "Two inseparable high-school friends try to score alcohol for a party before they head off to different colleges.",
+      "age": 16
+    },
+    {
+      "wiki": "The Hangover",
+      "rows": [
+        "comedy"
+      ],
+      "logline": "Three groomsmen wake up after a wild Las Vegas bachelor party with no memory of the night and no idea where the groom is.",
+      "age": 16
+    },
+    {
+      "wiki": "Knives Out",
+      "rows": [
+        "comedy",
+        "crime"
+      ],
+      "logline": "When a wealthy crime novelist dies after his 85th birthday, a famous detective investigates his eccentric, combative family."
+    },
+    {
+      "wiki": "Game Night (film)",
+      "rows": [
+        "comedy"
+      ],
+      "logline": "A couple's weekly game night turns real when a friend's murder-mystery party becomes an actual kidnapping."
+    },
+    {
+      "wiki": "Groundhog Day (film)",
+      "rows": [
+        "comedy",
+        "romance"
+      ],
+      "logline": "A cynical TV weatherman finds himself reliving the same day over and over in a small Pennsylvania town."
+    },
+    {
+      "wiki": "The Big Lebowski",
+      "rows": [
+        "comedy",
+        "crime"
+      ],
+      "logline": "Mistaken for a millionaire, laid-back bowler \"The Dude\" gets tangled up in a kidnapping plot, all over a ruined rug."
+    },
+    {
+      "wiki": "Jojo Rabbit",
+      "rows": [
+        "comedy",
+        "drama"
+      ],
+      "logline": "A lonely boy in Nazi Germany, whose imaginary friend is a buffoonish Hitler, discovers his mother is hiding a Jewish girl in their home."
+    },
+    {
+      "wiki": "Bridesmaids (2011 film)",
+      "rows": [
+        "comedy"
+      ],
+      "logline": "Picked as maid of honor, a down-on-her-luck woman competes with a wealthy rival to plan her best friend's wedding."
+    },
+    {
+      "wiki": "Crazy Rich Asians (film)",
+      "rows": [
+        "romance",
+        "comedy"
+      ],
+      "logline": "A New York economics professor travels to Singapore with her boyfriend and discovers his family is among the richest in Asia."
+    },
+    {
+      "wiki": "The Shawshank Redemption",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "A banker sentenced to life in prison for murders he did not commit forms a lasting friendship and never gives up hope."
+    },
+    {
+      "wiki": "Forrest Gump",
+      "rows": [
+        "drama",
+        "romance"
+      ],
+      "logline": "A kind-hearted man with a simple outlook witnesses and shapes decades of American history while never forgetting his first love."
+    },
+    {
+      "wiki": "Parasite (2019 film)",
+      "rows": [
+        "thriller",
+        "acclaimed"
+      ],
+      "logline": "A struggling family schemes its way into working for a wealthy household, until an unexpected discovery threatens everything."
+    },
+    {
+      "wiki": "Whiplash (2014 film)",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "An ambitious young jazz drummer is pushed to his limits by a ruthless instructor at an elite music conservatory."
+    },
+    {
+      "wiki": "The Social Network",
+      "rows": [
+        "drama"
+      ],
+      "logline": "Harvard student Mark Zuckerberg creates Facebook and finds himself at the center of lawsuits from friends and rivals."
+    },
+    {
+      "wiki": "Schindler's List",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "German industrialist Oskar Schindler saves more than a thousand Jewish refugees during the Holocaust by employing them in his factories."
+    },
+    {
+      "wiki": "12 Years a Slave (film)",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "Solomon Northup, a free Black man from New York, is abducted and sold into slavery in the American South.",
+      "age": 16
+    },
+    {
+      "wiki": "Moonlight (2016 film)",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "logline": "Three chapters in the life of Chiron, a young Black man growing up in Miami, as he searches for identity and connection."
+    },
+    {
+      "wiki": "The Green Mile (film)",
+      "rows": [
+        "drama"
+      ],
+      "logline": "A death-row guard in 1930s Louisiana comes to believe that one of his prisoners has a miraculous gift.",
+      "age": 16
+    },
+    {
+      "wiki": "Good Will Hunting",
+      "rows": [
+        "drama"
+      ],
+      "logline": "A janitor at MIT with a genius for mathematics works with a therapist to confront his past and decide his future."
+    },
+    {
+      "wiki": "CODA (2021 film)",
+      "rows": [
+        "drama",
+        "family"
+      ],
+      "logline": "The only hearing member of a deaf fishing family discovers a passion for singing and must choose between her dreams and her family."
+    },
+    {
+      "wiki": "Past Lives (film)",
+      "rows": [
+        "romance",
+        "drama"
+      ],
+      "logline": "Two childhood friends separated when one emigrates from Seoul reunite in New York two decades later for one fateful week."
+    },
+    {
+      "wiki": "La La Land",
+      "rows": [
+        "romance",
+        "acclaimed"
+      ],
+      "logline": "A jazz pianist and an aspiring actress fall in love in Los Angeles while chasing their dreams."
+    },
+    {
+      "wiki": "Titanic (1997 film)",
+      "rows": [
+        "romance",
+        "drama"
+      ],
+      "logline": "A young aristocrat falls for a poor artist aboard the ill-fated maiden voyage of the RMS Titanic."
+    },
+    {
+      "wiki": "The Notebook",
+      "rows": [
+        "romance"
+      ],
+      "logline": "A poor young man and a rich young woman fall in love one summer in 1940s South Carolina, only to be torn apart by class and war."
+    },
+    {
+      "wiki": "Pride & Prejudice (2005 film)",
+      "rows": [
+        "romance"
+      ],
+      "logline": "Spirited Elizabeth Bennet clashes with the proud, wealthy Mr. Darcy in Jane Austen's classic tale of love and misunderstanding."
+    },
+    {
+      "wiki": "About Time (2013 film)",
+      "rows": [
+        "romance",
+        "comedy"
+      ],
+      "logline": "At 21, Tim learns that the men in his family can travel back in time, and he uses the gift to try to win the woman he loves.",
+      "age": 16
+    },
+    {
+      "wiki": "Before Sunrise",
+      "rows": [
+        "romance"
+      ],
+      "logline": "An American man and a French woman meet on a train and spend one night walking and talking through Vienna."
+    },
+    {
+      "wiki": "Se7en",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "logline": "Two detectives hunt a serial killer who stages his murders after the seven deadly sins.",
+      "title": "Se7en"
+    },
+    {
+      "wiki": "The Silence of the Lambs (film)",
+      "rows": [
+        "thriller",
+        "crime",
+        "acclaimed"
+      ],
+      "logline": "An FBI trainee seeks the help of imprisoned cannibal Dr. Hannibal Lecter to catch another serial killer."
+    },
+    {
+      "wiki": "Gone Girl (film)",
+      "rows": [
+        "thriller"
+      ],
+      "logline": "When his wife disappears on their fifth anniversary, a husband becomes the prime suspect in a media frenzy."
+    },
+    {
+      "wiki": "Prisoners (2013 film)",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "logline": "When his young daughter and her friend go missing, a desperate father takes matters into his own hands."
+    },
+    {
+      "wiki": "Shutter Island (film)",
+      "rows": [
+        "thriller"
+      ],
+      "logline": "Two U.S. marshals investigate the disappearance of a patient from a hospital for the criminally insane on a remote island."
+    },
+    {
+      "wiki": "Nightcrawler (film)",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "logline": "A driven young man breaks into the cutthroat world of Los Angeles crime journalism, and will cross any line for the shot."
+    },
+    {
+      "wiki": "Zodiac (film)",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "logline": "A cartoonist, a reporter and a detective become obsessed with unmasking the Zodiac Killer in 1970s San Francisco."
+    },
+    {
+      "wiki": "No Country for Old Men (film)",
+      "rows": [
+        "thriller",
+        "crime",
+        "acclaimed"
+      ],
+      "logline": "A hunter stumbles upon drug money in the Texas desert and is pursued by a relentless, cold-blooded hitman."
+    },
+    {
+      "wiki": "Memento (film)",
+      "rows": [
+        "thriller"
+      ],
+      "logline": "A man who cannot form new memories uses notes and tattoos to hunt for his wife's killer."
+    },
+    {
+      "wiki": "Get Out",
+      "rows": [
+        "horror",
+        "thriller"
+      ],
+      "logline": "A young Black man visits his white girlfriend's family estate, where the weekend becomes more disturbing by the hour."
+    },
+    {
+      "wiki": "Hereditary (film)",
+      "rows": [
+        "horror"
+      ],
+      "logline": "After the family matriarch dies, her daughter's family begins to unravel as terrifying secrets about their ancestry come to light."
+    },
+    {
+      "wiki": "A Quiet Place",
+      "rows": [
+        "horror"
+      ],
+      "logline": "A family must live in silence to hide from creatures that hunt by sound."
+    },
+    {
+      "wiki": "It (2017 film)",
+      "rows": [
+        "horror"
+      ],
+      "logline": "A group of bullied kids in Derry, Maine, band together to face a shapeshifting monster that appears as a clown."
+    },
+    {
+      "wiki": "The Conjuring",
+      "rows": [
+        "horror"
+      ],
+      "logline": "Paranormal investigators Ed and Lorraine Warren help a family terrorized by a dark presence in their farmhouse."
+    },
+    {
+      "wiki": "The Shining (film)",
+      "rows": [
+        "horror"
+      ],
+      "logline": "A writer takes a job as winter caretaker of an isolated hotel, where a sinister presence drives him toward violence."
+    },
+    {
+      "wiki": "Us (2019 film)",
+      "rows": [
+        "horror"
+      ],
+      "logline": "A family's beach vacation turns into a nightmare when they are confronted by menacing doppelgangers of themselves."
+    },
+    {
+      "wiki": "Nope (film)",
+      "rows": [
+        "horror",
+        "scifi"
+      ],
+      "logline": "Siblings who run a horse ranch in inland California discover something strange and sinister in the skies above."
+    },
+    {
+      "wiki": "Talk to Me (2022 film)",
+      "rows": [
+        "horror"
+      ],
+      "logline": "A group of friends discover how to conjure spirits using an embalmed hand, until one of them goes too far."
+    },
+    {
+      "wiki": "Toy Story",
+      "rows": [
+        "family"
+      ],
+      "logline": "A cowboy doll feels threatened when a flashy new space-ranger action figure becomes his owner's favorite toy."
+    },
+    {
+      "wiki": "Spirited Away",
+      "rows": [
+        "family",
+        "acclaimed"
+      ],
+      "logline": "A young girl wanders into a world of spirits and must work in a bathhouse for gods to free her parents."
+    },
+    {
+      "wiki": "Coco (2017 film)",
+      "rows": [
+        "family"
+      ],
+      "logline": "Aspiring musician Miguel is transported to the Land of the Dead, where he seeks his great-great-grandfather's help.",
+      "cast": [
+        {
+          "name": "Anthony Gonzalez",
+          "role": "Miguel"
+        },
+        {
+          "name": "Gael García Bernal",
+          "role": "Héctor"
+        },
+        {
+          "name": "Benjamin Bratt",
+          "role": "Ernesto de la Cruz"
+        },
+        {
+          "name": "Alanna Ubach",
+          "role": "Mamá Imelda"
+        }
+      ]
+    },
+    {
+      "wiki": "Up (2009 film)",
+      "rows": [
+        "family"
+      ],
+      "logline": "A 78-year-old widower ties thousands of balloons to his house and flies to South America, with a young stowaway on board.",
+      "cast": [
+        {
+          "name": "Ed Asner",
+          "role": "Carl Fredricksen"
+        },
+        {
+          "name": "Jordan Nagai",
+          "role": "Russell"
+        },
+        {
+          "name": "Christopher Plummer",
+          "role": "Charles Muntz"
+        },
+        {
+          "name": "Bob Peterson",
+          "role": "Dug"
+        }
+      ]
+    },
+    {
+      "wiki": "Inside Out (2015 film)",
+      "rows": [
+        "family"
+      ],
+      "logline": "After her family moves to San Francisco, 11-year-old Riley's emotions, Joy, Sadness, Anger, Fear and Disgust, struggle to guide her."
+    },
+    {
+      "wiki": "Frozen (2013 film)",
+      "rows": [
+        "family"
+      ],
+      "logline": "Fearless Anna sets off on a journey with an ice harvester and a talking snowman to find her sister Elsa, whose icy powers have trapped their kingdom in eternal winter."
+    },
+    {
+      "wiki": "The Lion King",
+      "rows": [
+        "family"
+      ],
+      "logline": "Lion cub Simba flees his kingdom after his father's death, but must one day return to reclaim his place as king."
+    },
+    {
+      "wiki": "Shrek",
+      "rows": [
+        "family",
+        "comedy"
+      ],
+      "logline": "A grumpy ogre sets out to rescue a princess so he can get his swamp back, with a talkative donkey at his side.",
+      "cast": [
+        {
+          "name": "Mike Myers",
+          "role": "Shrek"
+        },
+        {
+          "name": "Eddie Murphy",
+          "role": "Donkey"
+        },
+        {
+          "name": "Cameron Diaz",
+          "role": "Princess Fiona"
+        },
+        {
+          "name": "John Lithgow",
+          "role": "Lord Farquaad"
+        }
+      ]
+    },
+    {
+      "wiki": "WALL-E",
+      "rows": [
+        "family",
+        "scifi"
+      ],
+      "logline": "A lonely trash-compacting robot on an abandoned Earth falls in love and follows her on a journey across the galaxy."
+    },
+    {
+      "wiki": "Paddington 2",
+      "rows": [
+        "family",
+        "comedy"
+      ],
+      "logline": "Paddington takes on odd jobs to buy the perfect birthday present for Aunt Lucy, until the gift is stolen and he is wrongly accused."
+    },
+    {
+      "wiki": "The Godfather",
+      "rows": [
+        "crime",
+        "acclaimed"
+      ],
+      "logline": "The aging patriarch of a crime dynasty transfers control of his empire to his reluctant youngest son."
+    },
+    {
+      "wiki": "Pulp Fiction",
+      "rows": [
+        "crime"
+      ],
+      "logline": "The lives of two hitmen, a boxer, a gangster's wife and a pair of diner bandits intertwine in tales of violence and redemption."
+    },
+    {
+      "wiki": "Goodfellas",
+      "rows": [
+        "crime"
+      ],
+      "logline": "The rise and fall of Henry Hill and his friends in the Italian-American mob over three decades."
+    },
+    {
+      "wiki": "The Departed",
+      "rows": [
+        "crime",
+        "thriller"
+      ],
+      "logline": "An undercover cop and a mole in the police department race to expose each other inside Boston's Irish mob."
+    },
+    {
+      "wiki": "Heat (1995 film)",
+      "rows": [
+        "crime",
+        "action"
+      ],
+      "logline": "A veteran LAPD detective hunts a meticulous professional thief planning one last score."
+    },
+    {
+      "wiki": "Joker (2019 film)",
+      "rows": [
+        "crime",
+        "drama"
+      ],
+      "logline": "Failed comedian Arthur Fleck descends into madness and violence in a crumbling Gotham City."
+    },
+    {
+      "wiki": "The Wolf of Wall Street (2013 film)",
+      "rows": [
+        "crime",
+        "comedy"
+      ],
+      "logline": "The true story of stockbroker Jordan Belfort's rise to wealth through fraud and excess, and his fall."
+    },
+    {
+      "wiki": "Baby Driver",
+      "rows": [
+        "action",
+        "crime"
+      ],
+      "logline": "A young getaway driver who relies on music to beat his tinnitus is coerced into a heist doomed to fail."
+    }
+  ]
+}

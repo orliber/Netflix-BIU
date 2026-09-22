@@ -15,6 +15,18 @@ The system operates with the following features:
 
 
 
+## Quick Start
+
+With Docker installed, run everything with one command (or double-click **Start Netflix-BIU.command** on macOS):
+
+```bash
+./start.sh           # build, start, load the catalog on first run, open http://localhost:3000
+./start.sh --reset   # same, but reload the catalog from scratch
+./start.sh --stop    # stop everything
+```
+
+Sign in as `user0@example.com` / `password123`, or as admin with `admin@example.com` / `admin123`.
+
 ##  Wiki Documentation
 
 Refer to the following pages for setup, usage, and UI demos:

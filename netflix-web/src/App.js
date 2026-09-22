@@ -1,41 +1,54 @@
-import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Login from './components/Login/Login';
-import Home from './components/Home/Home';
-import Signup from './components/Login/Signup';
-import Hero from './components/FirstPage/Hero';
-import SearchPage from './components/Utils/SearchPage';
-import TopMenu from './components/Utils/TopMenu';
-import Admin from './components/Admin/Admin';
-import './index.css';
+import React, { useEffect, useState } from 'react';
+import { BrowserRouter as Router, Navigate, Route, Routes } from 'react-router-dom';
+import { getSession } from './api';
+import { FeedbackProvider } from './components/ui/Feedback';
+import { PlaybackProvider } from './components/browse/Playback';
+import Navbar from './components/layout/Navbar';
+import Landing from './components/auth/Landing';
+import { Login, Signup } from './components/auth/Auth';
+import Home from './components/browse/Home';
+import SearchPage from './components/browse/SearchPage';
+import AdminDashboard from './components/admin/AdminDashboard';
 
-const App = () => {
-  // ✅ Set dark mode default to `true` (dark mode by default)
-  const [darkMode, setDarkMode] = useState(() => {
-    return localStorage.getItem("theme") === "light" ? false : true;
-  });
+function RequireAuth({ admin = false, children }) {
+  const session = getSession();
+  if (!session) return <Navigate to="/login" replace />;
+  if (admin && !session.isAdmin) return <Navigate to="/home" replace />;
+  return children;
+}
+
+function RedirectIfSignedIn({ children }) {
+  return getSession() ? <Navigate to="/home" replace /> : children;
+}
+
+export default function App() {
+  const [theme, setTheme] = useState(() => (localStorage.getItem('theme') === 'light' ? 'light' : 'dark'));
 
   useEffect(() => {
-    // ✅ Save to localStorage when changed
-    localStorage.setItem("theme", darkMode ? "dark" : "light");
-  }, [darkMode]);
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+
+  const toggleTheme = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
 
   return (
     <Router>
-      <TopMenu darkMode={darkMode} setDarkMode={setDarkMode} />
-    <div className={darkMode ? "dark-mode" : "light-mode"}>
-        {/* ✅ Ensure TopMenu is always rendered */}
-        <Routes>
-          <Route path="/" element={<Hero />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<Signup />} />
-          <Route path="/home" element={<Home />} />
-          <Route path="/search/:query" element={<SearchPage />} />
-          <Route path="/admin" element={<Admin />} />
-        </Routes>
-    </div>
+      <FeedbackProvider>
+        <PlaybackProvider>
+          <div className="app-shell">
+            <Navbar theme={theme} onToggleTheme={toggleTheme} />
+            <Routes>
+              <Route path="/" element={<RedirectIfSignedIn><Landing /></RedirectIfSignedIn>} />
+              <Route path="/login" element={<RedirectIfSignedIn><Login /></RedirectIfSignedIn>} />
+              <Route path="/signup" element={<RedirectIfSignedIn><Signup /></RedirectIfSignedIn>} />
+              <Route path="/home" element={<RequireAuth><Home /></RequireAuth>} />
+              <Route path="/search/:query" element={<RequireAuth><SearchPage /></RequireAuth>} />
+              <Route path="/admin" element={<RequireAuth admin><AdminDashboard /></RequireAuth>} />
+              <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
+          </div>
+        </PlaybackProvider>
+      </FeedbackProvider>
     </Router>
   );
-};
-
-export default App;
+}

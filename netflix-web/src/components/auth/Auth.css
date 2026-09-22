@@ -1,0 +1,233 @@
+/* Landing + auth share the poster-wall backdrop */
+
+.landing,
+.auth {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+}
+
+.landing-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 70% 60% at 30% 45%, rgba(10, 10, 15, 0.55) 0%, rgba(10, 10, 15, 0.94) 100%),
+    linear-gradient(180deg, rgba(10, 10, 15, 0.55) 0%, rgba(10, 10, 15, 0.2) 40%, #0a0a0f 100%),
+    url('../../assets/landing-collage.jpg') center / cover no-repeat;
+  animation: backdrop-drift 40s ease-in-out infinite alternate;
+}
+
+.landing-backdrop.dim {
+  background:
+    radial-gradient(ellipse 60% 60% at 50% 50%, rgba(10, 10, 15, 0.7) 0%, rgba(10, 10, 15, 0.95) 100%),
+    url('../../assets/landing-collage.jpg') center / cover no-repeat;
+}
+
+@keyframes backdrop-drift {
+  from { transform: scale(1.04) translate3d(0, 0, 0); }
+  to { transform: scale(1.1) translate3d(-1.5%, -1%, 0); }
+}
+
+/* ---------- Landing ---------- */
+
+.landing {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: calc(var(--nav-h) + 40px) var(--gutter) 48px;
+}
+
+.landing-hero {
+  max-width: 760px;
+  animation: pop-in var(--dur-slow) var(--ease);
+}
+
+.landing-hero h1 {
+  margin: 0 0 18px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(54px, 9vw, 108px);
+  line-height: 0.92;
+  letter-spacing: 1px;
+}
+
+.landing-hero h1 em {
+  font-style: normal;
+  color: var(--brand);
+}
+
+.landing-sub {
+  max-width: 560px;
+  font-size: clamp(16px, 1.6vw, 19px);
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.landing-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 32px;
+  max-width: 560px;
+}
+
+.landing-form .input {
+  height: 50px;
+  flex: 1;
+  background: rgba(10, 10, 15, 0.6);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+.landing-hint {
+  margin-top: 14px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.link {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Auth ---------- */
+
+.auth {
+  display: grid;
+  place-items: center;
+  padding: calc(var(--nav-h) + 24px) 16px 48px;
+}
+
+.auth-card {
+  width: min(440px, 100%);
+  padding: 40px 36px 32px;
+  border-radius: var(--radius-xl);
+  background: var(--glass);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  color: var(--text);
+  animation: pop-in var(--dur-slow) var(--ease);
+}
+
+.auth-card h1 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.auth-subtitle {
+  margin-top: 6px;
+  color: var(--text-muted);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.auth-form .btn {
+  margin-top: 6px;
+  width: 100%;
+}
+
+.field-hint {
+  font-size: 12.5px;
+  color: var(--text-faint);
+}
+
+.auth-footer {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 14.5px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.auth-footer a {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  color: var(--brand);
+}
+
+.auth-demo {
+  margin-top: 18px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--text-faint);
+  text-align: center;
+}
+
+.auth-demo code {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.avatar-picker {
+  display: flex;
+  gap: 12px;
+}
+
+.avatar-option {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 2px solid transparent;
+  opacity: 0.55;
+  transition: opacity var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast) var(--ease);
+}
+
+.avatar-option:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.avatar-option.selected {
+  opacity: 1;
+  border-color: var(--brand);
+}
+
+.avatar-option img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-check {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #fff;
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .landing-form {
+    flex-direction: column;
+  }
+  .auth-card {
+    padding: 32px 22px 24px;
+  }
+}

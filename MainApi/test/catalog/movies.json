@@ -1,0 +1,4616 @@
+{
+  "rows": [
+    {
+      "id": "trending",
+      "name": "Trending Now",
+      "promoted": true
+    },
+    {
+      "id": "action",
+      "name": "Action & Adventure",
+      "promoted": true
+    },
+    {
+      "id": "scifi",
+      "name": "Sci-Fi & Fantasy",
+      "promoted": true
+    },
+    {
+      "id": "comedy",
+      "name": "Comedies",
+      "promoted": true
+    },
+    {
+      "id": "drama",
+      "name": "Dramas",
+      "promoted": true
+    },
+    {
+      "id": "thriller",
+      "name": "Thrillers",
+      "promoted": true
+    },
+    {
+      "id": "horror",
+      "name": "Horror",
+      "promoted": true
+    },
+    {
+      "id": "family",
+      "name": "Animation & Family",
+      "promoted": true
+    },
+    {
+      "id": "crime",
+      "name": "Crime Movies",
+      "promoted": true
+    },
+    {
+      "id": "romance",
+      "name": "Romance",
+      "promoted": false
+    },
+    {
+      "id": "acclaimed",
+      "name": "Award-Winning Films",
+      "promoted": true
+    }
+  ],
+  "movies": [
+    {
+      "name": "Oppenheimer",
+      "description": "The story of J. Robert Oppenheimer, the physicist who led the race to build the atomic bomb, and the political reckoning that followed.",
+      "age": 16,
+      "time": "3h 0m",
+      "releaseDate": "2023-07-20",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Cillian Murphy",
+          "role": "J. Robert Oppenheimer"
+        },
+        {
+          "name": "Emily Blunt",
+          "role": "Katherine Oppenheimer"
+        },
+        {
+          "name": "Matt Damon",
+          "role": "Leslie Groves"
+        },
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Lewis Strauss"
+        },
+        {
+          "name": "Florence Pugh",
+          "role": "Jean Tatlock"
+        },
+        {
+          "name": "Josh Hartnett",
+          "role": "Ernest Lawrence"
+        }
+      ],
+      "properties": {
+        "genre": "Historical, Biographical, Thriller",
+        "language": "English",
+        "director": "Christopher Nolan",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt15398776"
+      },
+      "author": "Christopher Nolan",
+      "rows": [
+        "trending",
+        "drama",
+        "acclaimed"
+      ],
+      "image": "oppenheimer-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+    },
+    {
+      "name": "Barbie",
+      "description": "Life in Barbieland is perfect until Barbie starts having unsettling thoughts, sending her and Ken on an eye-opening trip to the real world.",
+      "age": 13,
+      "time": "1h 54m",
+      "releaseDate": "2023-07-19",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Margot Robbie",
+          "role": "Barbie"
+        },
+        {
+          "name": "Ryan Gosling",
+          "role": "Ken Carson"
+        },
+        {
+          "name": "America Ferrera",
+          "role": "Gloria"
+        },
+        {
+          "name": "Kate McKinnon",
+          "role": "Weird Barbie"
+        },
+        {
+          "name": "Issa Rae",
+          "role": "President Barbie"
+        },
+        {
+          "name": "Rhea Perlman",
+          "role": "Ruth Handler"
+        }
+      ],
+      "properties": {
+        "genre": "Romantic comedy, Adventure, Comedy",
+        "language": "English",
+        "director": "Greta Gerwig",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1517268"
+      },
+      "author": "Greta Gerwig",
+      "rows": [
+        "trending",
+        "comedy"
+      ],
+      "image": "barbie-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Barbie_(film)"
+    },
+    {
+      "name": "Dune: Part Two",
+      "description": "Paul Atreides unites with Chani and the Fremen on a path of revenge against the conspirators who destroyed his family.",
+      "age": 13,
+      "time": "2h 46m",
+      "releaseDate": "2024-02-27",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": "Paul Atreides"
+        },
+        {
+          "name": "Zendaya",
+          "role": "Chani"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Lady Jessica"
+        },
+        {
+          "name": "Josh Brolin",
+          "role": "Gurney Halleck"
+        },
+        {
+          "name": "Austin Butler",
+          "role": "Feyd-Rautha Harkonnen"
+        },
+        {
+          "name": "Florence Pugh",
+          "role": "Princess Irulan"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Action, Adventure",
+        "language": "English",
+        "director": "Denis Villeneuve",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt15239678"
+      },
+      "author": "Denis Villeneuve",
+      "rows": [
+        "trending",
+        "scifi",
+        "action"
+      ],
+      "image": "dune-part-two.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+    },
+    {
+      "name": "Dune",
+      "description": "When his noble family is handed control of the desert planet Arrakis, young Paul Atreides is pulled into a deadly struggle over the galaxy's most precious resource.",
+      "age": 13,
+      "time": "2h 35m",
+      "releaseDate": "2021-09-03",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": "Paul Atreides"
+        },
+        {
+          "name": "Zendaya",
+          "role": "Chani"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Lady Jessica"
+        },
+        {
+          "name": "Oscar Isaac",
+          "role": "Leto I Atreides"
+        },
+        {
+          "name": "Josh Brolin",
+          "role": "Gurney Halleck"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "role": "Vladimir Harkonnen"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Action, Adventure",
+        "language": "English",
+        "director": "Denis Villeneuve",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1160419"
+      },
+      "author": "Denis Villeneuve",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "image": "dune-2021-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dune_(2021_film)"
+    },
+    {
+      "name": "Everything Everywhere All at Once",
+      "description": "An overwhelmed laundromat owner discovers she must connect with versions of herself across parallel universes to stop a threat to the multiverse.",
+      "age": 16,
+      "time": "2h 19m",
+      "releaseDate": "2022-03-11",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Michelle Yeoh",
+          "role": "Evelyn Quan Wang"
+        },
+        {
+          "name": "Stephanie Hsu",
+          "role": "Joy Wang"
+        },
+        {
+          "name": "Ke Huy Quan",
+          "role": "Waymond Wang"
+        },
+        {
+          "name": "James Hong",
+          "role": "Gong Gong"
+        },
+        {
+          "name": "Jamie Lee Curtis",
+          "role": "Deirdre Beaubeirdra"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Action, Comedy drama",
+        "language": "English",
+        "director": "Dan Kwan, Daniel Scheinert",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt6710474"
+      },
+      "author": "Dan Kwan, Daniel Scheinert",
+      "rows": [
+        "trending",
+        "scifi",
+        "acclaimed"
+      ],
+      "image": "everything-everywhere-all-at-once.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+    },
+    {
+      "name": "Top Gun: Maverick",
+      "description": "Decades after flight school, Pete \"Maverick\" Mitchell returns to train an elite group of Top Gun graduates for a near-impossible mission.",
+      "age": 13,
+      "time": "2h 10m",
+      "releaseDate": "2022-05-18",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Tom Cruise",
+          "role": "Capt. Pete 'Maverick' Mitchell"
+        },
+        {
+          "name": "Miles Teller",
+          "role": "Lt. Bradley 'Rooster' Bradshaw"
+        },
+        {
+          "name": "Jennifer Connelly",
+          "role": "Penny Benjamin"
+        },
+        {
+          "name": "Jon Hamm",
+          "role": "Adm. Beau 'Cyclone' Simpson"
+        },
+        {
+          "name": "Glen Powell",
+          "role": "Lt. Jake 'Hangman' Seresin"
+        },
+        {
+          "name": "Ed Harris",
+          "role": "Radm. Chester 'Hammer' Cain"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Drama, Adventure",
+        "language": "English",
+        "director": "Joseph Kosinski",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1745960"
+      },
+      "author": "Joseph Kosinski",
+      "rows": [
+        "trending",
+        "action"
+      ],
+      "image": "top-gun-maverick.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Top_Gun:_Maverick"
+    },
+    {
+      "name": "Spider-Man: Across the Spider-Verse",
+      "description": "Miles Morales is catapulted across the multiverse, where he meets a society of Spider-People sworn to protect its very existence.",
+      "age": 7,
+      "time": "2h 20m",
+      "releaseDate": "2023-06-01",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Shameik Moore",
+          "role": "Miles Morales"
+        },
+        {
+          "name": "Hailee Steinfeld",
+          "role": "Gwen Stacy"
+        },
+        {
+          "name": "Brian Tyree Henry",
+          "role": "Jefferson Davis"
+        },
+        {
+          "name": "Luna Lauren Velez",
+          "role": ""
+        },
+        {
+          "name": "Jake Johnson",
+          "role": "Spider-Man"
+        },
+        {
+          "name": "Jason Schwartzman",
+          "role": "Spot"
+        }
+      ],
+      "properties": {
+        "genre": "Action comedy, Superhero, Action",
+        "language": "English",
+        "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt9362722"
+      },
+      "author": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+      "rows": [
+        "trending",
+        "family",
+        "action"
+      ],
+      "image": "spider-man-across-the-spider-verse.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
+    },
+    {
+      "name": "John Wick: Chapter 4",
+      "description": "With a price on his head, John Wick takes his fight against the High Table global, from Osaka to Berlin to Paris.",
+      "age": 16,
+      "time": "2h 49m",
+      "releaseDate": "2023-03-22",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Keanu Reeves",
+          "role": "John Wick"
+        },
+        {
+          "name": "Donnie Yen",
+          "role": "Caine"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "role": "Marquis Vincent Bisset de Gramont"
+        },
+        {
+          "name": "Laurence Fishburne",
+          "role": "The Bowery King"
+        },
+        {
+          "name": "Hiroyuki Sanada",
+          "role": "Shimazu Koji"
+        },
+        {
+          "name": "Shamier Anderson",
+          "role": "The Tracker / Mr. Nobody"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Action thriller, Neo-noir",
+        "language": "English",
+        "director": "Chad Stahelski",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt10366206"
+      },
+      "author": "Chad Stahelski",
+      "rows": [
+        "action"
+      ],
+      "image": "john-wick-chapter-4.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Wick:_Chapter_4"
+    },
+    {
+      "name": "Killers of the Flower Moon",
+      "description": "In 1920s Oklahoma, members of the oil-rich Osage Nation are murdered one by one, drawing the attention of the newly formed FBI.",
+      "age": 16,
+      "time": "3h 26m",
+      "releaseDate": "2023-05-20",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Ernest Burkhart"
+        },
+        {
+          "name": "Robert De Niro",
+          "role": "William Hale"
+        },
+        {
+          "name": "Lily Gladstone",
+          "role": "Mollie Kyle"
+        },
+        {
+          "name": "Jesse Plemons",
+          "role": "Tom White"
+        },
+        {
+          "name": "Tantoo Cardinal",
+          "role": "Lizzie Q"
+        },
+        {
+          "name": "John Lithgow",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Drama, Detective",
+        "language": "English",
+        "director": "Martin Scorsese",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt5537002"
+      },
+      "author": "Martin Scorsese",
+      "rows": [
+        "crime",
+        "drama"
+      ],
+      "image": "killers-of-the-flower-moon.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Killers_of_the_Flower_Moon"
+    },
+    {
+      "name": "Poor Things",
+      "description": "Brought back to life by an unorthodox scientist, Bella Baxter runs off on a whirlwind adventure across continents, hungry for experience.",
+      "age": 16,
+      "time": "2h 21m",
+      "releaseDate": "2023-09-01",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Emma Stone",
+          "role": "Bella Baxter"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "role": "Duncan Wedderburn"
+        },
+        {
+          "name": "Willem Dafoe",
+          "role": "Dr. Godwin Baxter"
+        },
+        {
+          "name": "Ramy Youssef",
+          "role": "Max McCandless"
+        },
+        {
+          "name": "Christopher Abbott",
+          "role": "Sir Aubrey de la Pole Blessington"
+        },
+        {
+          "name": "Jerrod Carmichael",
+          "role": "Harry Astley"
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Fantasy, Arthouse science fiction",
+        "language": "English",
+        "director": "Yorgos Lanthimos",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt14230458"
+      },
+      "author": "Yorgos Lanthimos",
+      "rows": [
+        "comedy",
+        "acclaimed"
+      ],
+      "image": "poor-things-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Poor_Things_(film)"
+    },
+    {
+      "name": "The Batman",
+      "description": "In his second year fighting crime, Batman follows a sadistic killer's trail of clues into the corruption at the heart of Gotham City.",
+      "age": 13,
+      "time": "2h 56m",
+      "releaseDate": "2022-02-23",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Robert Pattinson",
+          "role": "Batman"
+        },
+        {
+          "name": "Zoë Kravitz",
+          "role": "Catwoman"
+        },
+        {
+          "name": "Paul Dano",
+          "role": "Riddler"
+        },
+        {
+          "name": "Jeffrey Wright",
+          "role": "Jim Gordon"
+        },
+        {
+          "name": "John Turturro",
+          "role": "Carmine Falcone"
+        },
+        {
+          "name": "Peter Sarsgaard",
+          "role": "Gil Colson"
+        }
+      ],
+      "properties": {
+        "genre": "Superhero, Action, Drama",
+        "language": "English",
+        "director": "Matt Reeves",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1877830"
+      },
+      "author": "Matt Reeves",
+      "rows": [
+        "action",
+        "crime"
+      ],
+      "image": "the-batman-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Batman_(film)"
+    },
+    {
+      "name": "Mad Max: Fury Road",
+      "description": "In a post-apocalyptic wasteland, Max joins the rebel warrior Furiosa as she flees a tyrant across the desert in a war rig.",
+      "age": 16,
+      "time": "2h 0m",
+      "releaseDate": "2015-05-13",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Tom Hardy",
+          "role": "Max Rockatansky"
+        },
+        {
+          "name": "Charlize Theron",
+          "role": "Imperator Furiosa"
+        },
+        {
+          "name": "Nicholas Hoult",
+          "role": "Nux"
+        },
+        {
+          "name": "Hugh Keays-Byrne",
+          "role": "Immortan Joe"
+        },
+        {
+          "name": "Josh Helman",
+          "role": ""
+        },
+        {
+          "name": "Nathan Jones",
+          "role": "Rictus Erectus"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Adventure, Science fiction",
+        "language": "English",
+        "director": "George Miller",
+        "country": "Australia",
+        "rating": "R",
+        "imdb": "tt1392190"
+      },
+      "author": "George Miller",
+      "rows": [
+        "action",
+        "acclaimed"
+      ],
+      "image": "mad-max-fury-road.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road"
+    },
+    {
+      "name": "The Dark Knight",
+      "description": "Batman, Commissioner Gordon and District Attorney Harvey Dent take on Gotham's mob, until a criminal mastermind called the Joker unleashes chaos.",
+      "age": 13,
+      "time": "2h 33m",
+      "releaseDate": "2008-07-18",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Christian Bale",
+          "role": "Bruce Wayne"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "Alfred Pennyworth"
+        },
+        {
+          "name": "Heath Ledger",
+          "role": "The Joker"
+        },
+        {
+          "name": "Gary Oldman",
+          "role": "Jim Gordon"
+        },
+        {
+          "name": "Aaron Eckhart",
+          "role": "Harvey Dent"
+        },
+        {
+          "name": "Maggie Gyllenhaal",
+          "role": "Rachel Dawes"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Neo-noir, Crime thriller",
+        "language": "English",
+        "director": "Christopher Nolan",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0468569"
+      },
+      "author": "Christopher Nolan",
+      "rows": [
+        "action",
+        "crime",
+        "acclaimed"
+      ],
+      "image": "the-dark-knight.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Dark_Knight"
+    },
+    {
+      "name": "Gladiator",
+      "description": "Betrayed and enslaved, a Roman general fights his way through the arenas to seek revenge on the corrupt emperor who murdered his family.",
+      "age": 16,
+      "time": "2h 35m",
+      "releaseDate": "2000-05-05",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Russell Crowe",
+          "role": "Maximus Decimus Meridius"
+        },
+        {
+          "name": "Joaquin Phoenix",
+          "role": "Commodus"
+        },
+        {
+          "name": "Connie Nielsen",
+          "role": "Lucilla"
+        },
+        {
+          "name": "Oliver Reed",
+          "role": "Antonius Proximo"
+        },
+        {
+          "name": "Derek Jacobi",
+          "role": "Senator Gracchus"
+        },
+        {
+          "name": "Djimon Hounsou",
+          "role": "Juba"
+        }
+      ],
+      "properties": {
+        "genre": "Sword-and-sandal, Melodrama, Action",
+        "language": "English",
+        "director": "Ridley Scott",
+        "country": "United Kingdom",
+        "rating": "R",
+        "imdb": "tt0172495"
+      },
+      "author": "Ridley Scott",
+      "rows": [
+        "action",
+        "drama"
+      ],
+      "image": "gladiator-2000-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"
+    },
+    {
+      "name": "Mission: Impossible – Fallout",
+      "description": "After a mission goes wrong, Ethan Hunt and his IMF team race against time to recover stolen plutonium before it falls into the wrong hands.",
+      "age": 13,
+      "time": "2h 27m",
+      "releaseDate": "2018-07-12",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Tom Cruise",
+          "role": "Ethan Hunt"
+        },
+        {
+          "name": "Henry Cavill",
+          "role": "August Walker"
+        },
+        {
+          "name": "Ving Rhames",
+          "role": "Luther Stickell"
+        },
+        {
+          "name": "Simon Pegg",
+          "role": "Benji Dunn"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Ilsa Faust"
+        },
+        {
+          "name": "Sean Harris",
+          "role": "Solomon Lane"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Thriller, Adventure",
+        "language": "English",
+        "director": "Christopher McQuarrie",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt4912910"
+      },
+      "author": "Christopher McQuarrie",
+      "rows": [
+        "action"
+      ],
+      "image": "mission-impossible-fallout.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mission:_Impossible_–_Fallout"
+    },
+    {
+      "name": "John Wick",
+      "description": "A retired hitman comes out of retirement to track down the gangsters who took everything from him.",
+      "age": 16,
+      "time": "1h 41m",
+      "releaseDate": "2014-10-24",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Keanu Reeves",
+          "role": "John Wick"
+        },
+        {
+          "name": "Michael Nyqvist",
+          "role": "Viggo Tarasov"
+        },
+        {
+          "name": "Alfie Allen",
+          "role": "Iosef Tarasov"
+        },
+        {
+          "name": "Adrianne Palicki",
+          "role": "Ms. Perkins"
+        },
+        {
+          "name": "Bridget Moynahan",
+          "role": "Helen Wick"
+        },
+        {
+          "name": "Dean Winters",
+          "role": "Avi"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Thriller, Crime thriller",
+        "language": "English",
+        "director": "Chad Stahelski, David Leitch",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2911666"
+      },
+      "author": "Chad Stahelski, David Leitch",
+      "rows": [
+        "action"
+      ],
+      "image": "john-wick-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Wick_(film)"
+    },
+    {
+      "name": "Die Hard",
+      "description": "NYPD cop John McClane is the only hope for hostages when terrorists seize a Los Angeles skyscraper on Christmas Eve.",
+      "age": 16,
+      "time": "2h 11m",
+      "releaseDate": "1988-07-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Bruce Willis",
+          "role": "John McClane"
+        },
+        {
+          "name": "Alan Rickman",
+          "role": "Hans Gruber"
+        },
+        {
+          "name": "Alexander Godunov",
+          "role": "Karl"
+        },
+        {
+          "name": "Bonnie Bedelia",
+          "role": "Holly Gennero"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Action thriller, Christmas",
+        "language": "English",
+        "director": "John McTiernan",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0095016"
+      },
+      "author": "John McTiernan",
+      "rows": [
+        "action"
+      ],
+      "image": "die-hard.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Die_Hard"
+    },
+    {
+      "name": "Raiders of the Lost Ark",
+      "description": "Archaeologist Indiana Jones races the Nazis around the globe to find the legendary Ark of the Covenant.",
+      "age": 7,
+      "time": "1h 55m",
+      "releaseDate": "1981-06-12",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Harrison Ford",
+          "role": "Indiana Jones"
+        },
+        {
+          "name": "Karen Allen",
+          "role": "Marion Ravenwood"
+        },
+        {
+          "name": "Paul Freeman",
+          "role": "René Belloq"
+        },
+        {
+          "name": "Ronald Lacey",
+          "role": "Major Arnold Toht"
+        },
+        {
+          "name": "John Rhys-Davies",
+          "role": "Sallah"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Treasure hunt",
+        "language": "English",
+        "director": "Steven Spielberg",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt0082971"
+      },
+      "author": "Steven Spielberg",
+      "rows": [
+        "action"
+      ],
+      "image": "raiders-of-the-lost-ark.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
+    },
+    {
+      "name": "The Matrix",
+      "description": "A hacker learns that the world he knows is a simulation and joins a rebellion against the machines that built it.",
+      "age": 16,
+      "time": "2h 16m",
+      "releaseDate": "1999-03-31",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Keanu Reeves",
+          "role": "Neo"
+        },
+        {
+          "name": "Laurence Fishburne",
+          "role": "Morpheus"
+        },
+        {
+          "name": "Carrie-Anne Moss",
+          "role": "Trinity"
+        },
+        {
+          "name": "Hugo Weaving",
+          "role": "Agent Smith"
+        },
+        {
+          "name": "Joe Pantoliano",
+          "role": "Cypher"
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Dystopian, Cyberpunk",
+        "language": "English",
+        "director": "Lana Wachowski, Lilly Wachowski",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0133093"
+      },
+      "author": "Lana Wachowski, Lilly Wachowski",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "image": "the-matrix.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Matrix"
+    },
+    {
+      "name": "Avengers: Endgame",
+      "description": "After Thanos wipes out half of all life, the remaining Avengers assemble one last time to undo the damage.",
+      "age": 13,
+      "time": "3h 1m",
+      "releaseDate": "2019-04-22",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Tony Stark/Iron Man"
+        },
+        {
+          "name": "Chris Evans",
+          "role": "Steve Rogers/Captain America"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "role": "Bruce Banner/Hulk"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "role": "Thor"
+        },
+        {
+          "name": "Scarlett Johansson",
+          "role": "Natasha Romanoff/Black Widow"
+        },
+        {
+          "name": "Jeremy Renner",
+          "role": "Clint Barton/Hawkeye"
+        }
+      ],
+      "properties": {
+        "genre": "Superhero, Action, Adventure",
+        "language": "English",
+        "director": "Anthony Russo, Joe Russo",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt4154796"
+      },
+      "author": "Anthony Russo, Joe Russo",
+      "rows": [
+        "action",
+        "scifi"
+      ],
+      "image": "avengers-endgame.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+    },
+    {
+      "name": "Black Panther",
+      "description": "T'Challa returns home to the hidden, technologically advanced nation of Wakanda to take the throne, only to face a challenger from his past.",
+      "age": 13,
+      "time": "2h 14m",
+      "releaseDate": "2018-02-14",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Chadwick Boseman",
+          "role": "T’Challa/Black Panther"
+        },
+        {
+          "name": "Michael B. Jordan",
+          "role": "Erik Killmonger"
+        },
+        {
+          "name": "Lupita Nyong'o",
+          "role": "Nakia"
+        },
+        {
+          "name": "Danai Gurira",
+          "role": "Okoye"
+        },
+        {
+          "name": "Martin Freeman",
+          "role": "Everett K. Ross"
+        },
+        {
+          "name": "Daniel Kaluuya",
+          "role": "W’Kabi"
+        }
+      ],
+      "properties": {
+        "genre": "Superhero, Action, Adventure",
+        "language": "American English",
+        "director": "Ryan Coogler",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1825683"
+      },
+      "author": "Ryan Coogler",
+      "rows": [
+        "action"
+      ],
+      "image": "black-panther-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Black_Panther_(film)"
+    },
+    {
+      "name": "Inception",
+      "description": "A thief who steals secrets from people's dreams is offered a chance at redemption: plant an idea in a target's mind.",
+      "age": 13,
+      "time": "2h 28m",
+      "releaseDate": "2010-07-08",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Dominick Cobb"
+        },
+        {
+          "name": "Ken Watanabe",
+          "role": "Saito"
+        },
+        {
+          "name": "Joseph Gordon-Levitt",
+          "role": "Arthur"
+        },
+        {
+          "name": "Marion Cotillard",
+          "role": "Mal"
+        },
+        {
+          "name": "Elliot Page{{efn",
+          "role": ""
+        },
+        {
+          "name": "Tom Hardy",
+          "role": "Eames"
+        }
+      ],
+      "properties": {
+        "genre": "Heist, Science fiction, Thriller",
+        "language": "English",
+        "director": "Christopher Nolan",
+        "country": "United Kingdom",
+        "rating": "PG-13",
+        "imdb": "tt1375666"
+      },
+      "author": "Christopher Nolan",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "image": "inception.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inception"
+    },
+    {
+      "name": "Interstellar",
+      "description": "With Earth becoming uninhabitable, a former pilot leads a team of explorers through a wormhole in search of a new home for humanity.",
+      "age": 13,
+      "time": "2h 49m",
+      "releaseDate": "2014-10-26",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Matthew McConaughey",
+          "role": "Joseph Cooper"
+        },
+        {
+          "name": "Anne Hathaway",
+          "role": "Amelia Brand"
+        },
+        {
+          "name": "Jessica Chastain",
+          "role": "Murph (as a woman)"
+        },
+        {
+          "name": "Bill Irwin",
+          "role": "TARS"
+        },
+        {
+          "name": "Ellen Burstyn",
+          "role": "Murph (as an old, sick woman)"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "John Brand"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Adventure, Dystopian",
+        "language": "English",
+        "director": "Christopher Nolan",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0816692"
+      },
+      "author": "Christopher Nolan",
+      "rows": [
+        "scifi",
+        "drama"
+      ],
+      "image": "interstellar-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Interstellar_(film)"
+    },
+    {
+      "name": "Blade Runner 2049",
+      "description": "A young blade runner uncovers a long-buried secret that leads him to track down Rick Deckard, missing for thirty years.",
+      "age": 16,
+      "time": "2h 44m",
+      "releaseDate": "2017-10-04",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Ryan Gosling",
+          "role": ""
+        },
+        {
+          "name": "Harrison Ford",
+          "role": "Rick Deckard"
+        },
+        {
+          "name": "Ana de Armas",
+          "role": ""
+        },
+        {
+          "name": "Sylvia Hoeks",
+          "role": ""
+        },
+        {
+          "name": "Robin Wright",
+          "role": ""
+        },
+        {
+          "name": "Mackenzie Davis",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Mystery, Cyberpunk",
+        "language": "English",
+        "director": "Denis Villeneuve",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1856101"
+      },
+      "author": "Denis Villeneuve",
+      "rows": [
+        "scifi"
+      ],
+      "image": "blade-runner-2049.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blade_Runner_2049"
+    },
+    {
+      "name": "Arrival",
+      "description": "When mysterious spacecraft touch down around the world, a linguist is recruited to find a way to communicate with the visitors.",
+      "age": 13,
+      "time": "1h 56m",
+      "releaseDate": "2016-11-10",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Amy Adams",
+          "role": "Louise Banks"
+        },
+        {
+          "name": "Jeremy Renner",
+          "role": "Ian Donnelly"
+        },
+        {
+          "name": "Forest Whitaker",
+          "role": "Colonel G. T. Weber"
+        },
+        {
+          "name": "Michael Stuhlbarg",
+          "role": "Agent Halpern"
+        },
+        {
+          "name": "Tzi Ma",
+          "role": "General Shang"
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Science fiction, Thriller",
+        "language": "English",
+        "director": "Denis Villeneuve",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt2543164"
+      },
+      "author": "Denis Villeneuve",
+      "rows": [
+        "scifi",
+        "drama"
+      ],
+      "image": "arrival-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arrival_(film)"
+    },
+    {
+      "name": "The Martian",
+      "description": "Stranded alone on Mars and presumed dead, an astronaut must use his wits and science to survive until rescue.",
+      "age": 13,
+      "time": "2h 21m",
+      "releaseDate": "2015-10-01",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Matt Damon",
+          "role": "Mark Watney"
+        },
+        {
+          "name": "Jessica Chastain",
+          "role": ""
+        },
+        {
+          "name": "Kristen Wiig",
+          "role": ""
+        },
+        {
+          "name": "Jeff Daniels",
+          "role": ""
+        },
+        {
+          "name": "Michael Peña",
+          "role": ""
+        },
+        {
+          "name": "Kate Mara",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Survival, Adventure",
+        "language": "English",
+        "director": "Ridley Scott",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt3659388"
+      },
+      "author": "Ridley Scott",
+      "rows": [
+        "scifi"
+      ],
+      "image": "the-martian-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Martian_(film)"
+    },
+    {
+      "name": "Gravity",
+      "description": "Two astronauts are left adrift in orbit after debris destroys their space shuttle, with oxygen running out.",
+      "age": 13,
+      "time": "1h 31m",
+      "releaseDate": "2013-08-28",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Sandra Bullock",
+          "role": "Dr. Ryan Stone"
+        },
+        {
+          "name": "George Clooney",
+          "role": "Lieutenant Matt Kowalski"
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Thriller, Disaster",
+        "language": "English",
+        "director": "Alfonso Cuarón",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1454468"
+      },
+      "author": "Alfonso Cuarón",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "image": "gravity-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gravity_(2013_film)"
+    },
+    {
+      "name": "Ex Machina",
+      "description": "A young programmer is invited to a reclusive CEO's remote estate to test whether a humanoid AI is truly conscious.",
+      "age": 16,
+      "time": "1h 48m",
+      "releaseDate": "2014-12-16",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Domhnall Gleeson",
+          "role": "Caleb Smith"
+        },
+        {
+          "name": "Alicia Vikander",
+          "role": "Ava"
+        },
+        {
+          "name": "Oscar Isaac",
+          "role": "Nathan Bateman"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Psychological thriller, Drama",
+        "language": "English",
+        "director": "Alex Garland",
+        "country": "United Kingdom",
+        "rating": "R",
+        "imdb": "tt0470752"
+      },
+      "author": "Alex Garland",
+      "rows": [
+        "scifi",
+        "thriller"
+      ],
+      "image": "ex-machina-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ex_Machina_(film)"
+    },
+    {
+      "name": "Her",
+      "description": "A lonely writer develops an unlikely relationship with an intelligent operating system designed to meet his every need.",
+      "age": 16,
+      "time": "2h 6m",
+      "releaseDate": "2013-10-12",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Joaquin Phoenix",
+          "role": "Theodore Twombly"
+        },
+        {
+          "name": "Amy Adams",
+          "role": ""
+        },
+        {
+          "name": "Rooney Mara",
+          "role": ""
+        },
+        {
+          "name": "Olivia Wilde",
+          "role": ""
+        },
+        {
+          "name": "Scarlett Johansson",
+          "role": "Samantha"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Drama, Romantic comedy",
+        "language": "English",
+        "director": "Spike Jonze",
+        "country": "United States",
+        "imdb": "tt1798709"
+      },
+      "author": "Spike Jonze",
+      "rows": [
+        "romance",
+        "scifi"
+      ],
+      "image": "her-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Her_(2013_film)"
+    },
+    {
+      "name": "Alien",
+      "description": "The crew of a commercial spaceship answers a distress call and brings aboard a deadly lifeform.",
+      "age": 16,
+      "time": "1h 57m",
+      "releaseDate": "1979-05-25",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Tom Skerritt",
+          "role": "Arthur Dallas"
+        },
+        {
+          "name": "Sigourney Weaver",
+          "role": "Ellen Ripley"
+        },
+        {
+          "name": "Veronica Cartwright",
+          "role": "Joan Lambert"
+        },
+        {
+          "name": "Harry Dean Stanton",
+          "role": "Samuel Brett"
+        },
+        {
+          "name": "John Hurt",
+          "role": "Gilbert Kane"
+        },
+        {
+          "name": "Ian Holm",
+          "role": "Ash"
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Science fiction, Thriller",
+        "language": "English",
+        "director": "Ridley Scott",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0078748"
+      },
+      "author": "Ridley Scott",
+      "rows": [
+        "horror",
+        "scifi"
+      ],
+      "image": "alien-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alien_(film)"
+    },
+    {
+      "name": "Star Wars: A New Hope",
+      "description": "A farm boy joins a Jedi Knight, a smuggler and a rebel princess to rescue the galaxy from the Empire's planet-destroying Death Star.",
+      "age": 7,
+      "time": "2h 1m",
+      "releaseDate": "1977-05-25",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Mark Hamill",
+          "role": "Luke Skywalker"
+        },
+        {
+          "name": "Harrison Ford",
+          "role": "Han Solo"
+        },
+        {
+          "name": "Carrie Fisher",
+          "role": "Princess Leia"
+        },
+        {
+          "name": "Peter Cushing",
+          "role": "Wilhuff Tarkin"
+        },
+        {
+          "name": "Alec Guinness",
+          "role": "Obi-Wan Kenobi"
+        }
+      ],
+      "properties": {
+        "genre": "Space opera, Science fiction, Action",
+        "language": "English",
+        "director": "George Lucas",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt0076759"
+      },
+      "author": "George Lucas",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "image": "star-wars-a-new-hope-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+    },
+    {
+      "name": "Back to the Future",
+      "description": "Teenager Marty McFly is accidentally sent back to 1955 in a time-traveling DeLorean and must make sure his parents fall in love.",
+      "age": 7,
+      "time": "1h 55m",
+      "releaseDate": "1985-07-03",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Michael J. Fox",
+          "role": "Marty McFly"
+        },
+        {
+          "name": "Christopher Lloyd",
+          "role": "Emmett Brown"
+        },
+        {
+          "name": "Lea Thompson",
+          "role": "Lorraine Baines McFly"
+        },
+        {
+          "name": "Crispin Glover",
+          "role": "George McFly"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Adventure, Comedy",
+        "language": "English",
+        "director": "Robert Zemeckis",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt0088763"
+      },
+      "author": "Robert Zemeckis",
+      "rows": [
+        "scifi",
+        "comedy",
+        "family"
+      ],
+      "image": "back-to-the-future.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+    },
+    {
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "description": "A humble hobbit and eight companions set out on a perilous journey to destroy a powerful ring and save Middle-earth.",
+      "age": 13,
+      "time": "2h 58m",
+      "releaseDate": "2001-12-19",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Elijah Wood",
+          "role": "Frodo Baggins"
+        },
+        {
+          "name": "Ian McKellen",
+          "role": "Gandalf"
+        },
+        {
+          "name": "Liv Tyler",
+          "role": "Arwen"
+        },
+        {
+          "name": "Viggo Mortensen",
+          "role": "Aragorn"
+        },
+        {
+          "name": "Sean Astin",
+          "role": "Samwise Gamgee"
+        },
+        {
+          "name": "Cate Blanchett",
+          "role": "Galadriel"
+        }
+      ],
+      "properties": {
+        "genre": "Fantasy, Adventure, Action",
+        "language": "English",
+        "director": "Peter Jackson",
+        "country": "New Zealand",
+        "rating": "PG-13",
+        "imdb": "tt0120737"
+      },
+      "author": "Peter Jackson",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "image": "the-lord-of-the-rings-the-fellowship-of-the-ring.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    },
+    {
+      "name": "Avatar",
+      "description": "A paralyzed Marine sent to the moon Pandora is torn between following orders and protecting the world he has come to call home.",
+      "age": 13,
+      "time": "2h 42m",
+      "releaseDate": "2009-12-16",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Sam Worthington",
+          "role": "Jake Sully"
+        },
+        {
+          "name": "Zoe Saldana",
+          "role": ""
+        },
+        {
+          "name": "Stephen Lang",
+          "role": "Miles Quaritch"
+        },
+        {
+          "name": "Michelle Rodriguez",
+          "role": "Trudy Chacón"
+        },
+        {
+          "name": "Sigourney Weaver",
+          "role": "Grace Augustine"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Action, Adventure",
+        "language": "Na'Vi",
+        "director": "James Cameron",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0499549"
+      },
+      "author": "James Cameron",
+      "rows": [
+        "scifi",
+        "action"
+      ],
+      "image": "avatar-2009-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Avatar_(2009_film)"
+    },
+    {
+      "name": "Jurassic Park",
+      "description": "A theme park of cloned dinosaurs goes terribly wrong when the power fails during a preview tour.",
+      "age": 13,
+      "time": "2h 7m",
+      "releaseDate": "1993-06-09",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Sam Neill",
+          "role": "Alan Grant"
+        },
+        {
+          "name": "Laura Dern",
+          "role": "Ellie Sattler"
+        },
+        {
+          "name": "Jeff Goldblum",
+          "role": "Ian Malcolm"
+        },
+        {
+          "name": "Richard Attenborough",
+          "role": "John Hammond"
+        },
+        {
+          "name": "Bob Peck",
+          "role": "Robert Muldoon"
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Adventure, Action",
+        "language": "English",
+        "director": "Steven Spielberg",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0107290"
+      },
+      "author": "Steven Spielberg",
+      "rows": [
+        "scifi",
+        "action",
+        "family"
+      ],
+      "image": "jurassic-park.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jurassic_Park"
+    },
+    {
+      "name": "Terminator 2: Judgment Day",
+      "description": "A reprogrammed Terminator is sent back in time to protect young John Connor from a more advanced, shape-shifting killer.",
+      "age": 16,
+      "time": "2h 17m",
+      "releaseDate": "1991-07-03",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Arnold Schwarzenegger",
+          "role": "Terminator"
+        },
+        {
+          "name": "Linda Hamilton",
+          "role": "Sarah Connor"
+        },
+        {
+          "name": "Robert Patrick",
+          "role": "T-1000"
+        }
+      ],
+      "properties": {
+        "genre": "Action, Thriller, Science fiction",
+        "language": "English",
+        "director": "James Cameron",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0103064"
+      },
+      "author": "James Cameron",
+      "rows": [
+        "action",
+        "scifi"
+      ],
+      "image": "terminator-2-judgment-day.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day"
+    },
+    {
+      "name": "The Grand Budapest Hotel",
+      "description": "A legendary hotel concierge and his loyal lobby boy are caught up in the theft of a priceless painting and a family fortune.",
+      "age": 16,
+      "time": "1h 39m",
+      "releaseDate": "2014-02-06",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Ralph Fiennes",
+          "role": "Monsieur Gustave H."
+        },
+        {
+          "name": "F. Murray Abraham",
+          "role": "the elderly Zero"
+        },
+        {
+          "name": "Mathieu Amalric",
+          "role": "Serge X"
+        },
+        {
+          "name": "Adrien Brody",
+          "role": "Dmitri"
+        },
+        {
+          "name": "Willem Dafoe",
+          "role": "J. G. Jopling"
+        },
+        {
+          "name": "Jeff Goldblum",
+          "role": "Deputy Vilmos Kovacs"
+        }
+      ],
+      "properties": {
+        "genre": "Comedy, Drama, Adventure",
+        "language": "English",
+        "director": "Wes Anderson",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2278388"
+      },
+      "author": "Wes Anderson",
+      "rows": [
+        "comedy",
+        "acclaimed"
+      ],
+      "image": "the-grand-budapest-hotel.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel"
+    },
+    {
+      "name": "Superbad",
+      "description": "Two inseparable high-school friends try to score alcohol for a party before they head off to different colleges.",
+      "age": 16,
+      "time": "1h 54m",
+      "releaseDate": "2007-08-17",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jonah Hill",
+          "role": ""
+        },
+        {
+          "name": "Michael Cera",
+          "role": "Evan"
+        },
+        {
+          "name": "Seth Rogen",
+          "role": ""
+        },
+        {
+          "name": "Bill Hader",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy, Sex comedy, Coming-of-age",
+        "language": "English",
+        "director": "Greg Mottola",
+        "country": "United States",
+        "imdb": "tt0829482"
+      },
+      "author": "Greg Mottola",
+      "rows": [
+        "comedy"
+      ],
+      "image": "superbad.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Superbad"
+    },
+    {
+      "name": "The Hangover",
+      "description": "Three groomsmen wake up after a wild Las Vegas bachelor party with no memory of the night and no idea where the groom is.",
+      "age": 16,
+      "time": "1h 40m",
+      "releaseDate": "2009-05-30",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Bradley Cooper",
+          "role": ""
+        },
+        {
+          "name": "Ed Helms",
+          "role": "Stuart Price"
+        },
+        {
+          "name": "Zach Galifianakis",
+          "role": "Alan Garner"
+        },
+        {
+          "name": "Heather Graham",
+          "role": ""
+        },
+        {
+          "name": "Justin Bartha",
+          "role": ""
+        },
+        {
+          "name": "Jeffrey Tambor",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy",
+        "language": "English",
+        "director": "Todd Phillips",
+        "country": "United States",
+        "imdb": "tt1119646"
+      },
+      "author": "Todd Phillips",
+      "rows": [
+        "comedy"
+      ],
+      "image": "the-hangover.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Hangover"
+    },
+    {
+      "name": "Knives Out",
+      "description": "When a wealthy crime novelist dies after his 85th birthday, a famous detective investigates his eccentric, combative family.",
+      "age": 13,
+      "time": "2h 10m",
+      "releaseDate": "2019-11-27",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Daniel Craig",
+          "role": "Benoit Blanc"
+        },
+        {
+          "name": "Chris Evans",
+          "role": ""
+        },
+        {
+          "name": "Ana de Armas",
+          "role": ""
+        },
+        {
+          "name": "Jamie Lee Curtis",
+          "role": ""
+        },
+        {
+          "name": "Michael Shannon",
+          "role": ""
+        },
+        {
+          "name": "Don Johnson",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Crime, Mystery",
+        "language": "English",
+        "director": "Rian Johnson",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt8946378"
+      },
+      "author": "Rian Johnson",
+      "rows": [
+        "comedy",
+        "crime"
+      ],
+      "image": "knives-out.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Knives_Out"
+    },
+    {
+      "name": "Game Night",
+      "description": "A couple's weekly game night turns real when a friend's murder-mystery party becomes an actual kidnapping.",
+      "age": 16,
+      "time": "1h 40m",
+      "releaseDate": "2018-02-22",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Jason Bateman",
+          "role": ""
+        },
+        {
+          "name": "Rachel McAdams",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy thriller, Action, Mystery",
+        "language": "English",
+        "director": "John Francis Daley, Jonathan Goldstein",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2704998"
+      },
+      "author": "John Francis Daley, Jonathan Goldstein",
+      "rows": [
+        "comedy"
+      ],
+      "image": "game-night-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Game_Night_(film)"
+    },
+    {
+      "name": "Groundhog Day",
+      "description": "A cynical TV weatherman finds himself reliving the same day over and over in a small Pennsylvania town.",
+      "age": 7,
+      "time": "1h 41m",
+      "releaseDate": "1993-02-12",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Bill Murray",
+          "role": "Phil Connors"
+        },
+        {
+          "name": "Andie MacDowell",
+          "role": "Rita Hanson"
+        },
+        {
+          "name": "Chris Elliott",
+          "role": "Larry"
+        }
+      ],
+      "properties": {
+        "genre": "Comedy, Romance, Comedy drama",
+        "language": "English",
+        "director": "Harold Ramis",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt0107048"
+      },
+      "author": "Harold Ramis",
+      "rows": [
+        "comedy",
+        "romance"
+      ],
+      "image": "groundhog-day-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)"
+    },
+    {
+      "name": "The Big Lebowski",
+      "description": "Mistaken for a millionaire, laid-back bowler \"The Dude\" gets tangled up in a kidnapping plot, all over a ruined rug.",
+      "age": 16,
+      "time": "1h 57m",
+      "releaseDate": "1998-02-26",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jeff Bridges",
+          "role": "The Dude"
+        },
+        {
+          "name": "John Goodman",
+          "role": "Walter Sobchak"
+        },
+        {
+          "name": "Julianne Moore",
+          "role": "Maude Lebowski"
+        },
+        {
+          "name": "Steve Buscemi",
+          "role": "Theodore Donald Kerabatsos"
+        },
+        {
+          "name": "John Turturro",
+          "role": "Jesus Quintana"
+        }
+      ],
+      "properties": {
+        "genre": "Comedy, Crime, Comedy of error",
+        "language": "English",
+        "director": "Joel Coen, Ethan Coen",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0118715"
+      },
+      "author": "Joel Coen, Ethan Coen",
+      "rows": [
+        "comedy",
+        "crime"
+      ],
+      "image": "the-big-lebowski.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Big_Lebowski"
+    },
+    {
+      "name": "Jojo Rabbit",
+      "description": "A lonely boy in Nazi Germany, whose imaginary friend is a buffoonish Hitler, discovers his mother is hiding a Jewish girl in their home.",
+      "age": 13,
+      "time": "1h 48m",
+      "releaseDate": "2019-09-08",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Roman Griffin Davis",
+          "role": "Johannes \"Jojo\" Betzler"
+        },
+        {
+          "name": "Thomasin McKenzie",
+          "role": "Elsa Korr"
+        },
+        {
+          "name": "Taika Waititi",
+          "role": "Adolf Hitler"
+        },
+        {
+          "name": "Rebel Wilson",
+          "role": "Fräulein Rahm"
+        },
+        {
+          "name": "Stephen Merchant",
+          "role": "Captain Deertz"
+        },
+        {
+          "name": "Alfie Allen",
+          "role": "Finkel"
+        }
+      ],
+      "properties": {
+        "genre": "Comedy drama, Comedy, Drama",
+        "language": "English",
+        "director": "Taika Waititi",
+        "country": "New Zealand",
+        "rating": "PG-13",
+        "imdb": "tt2584384"
+      },
+      "author": "Taika Waititi",
+      "rows": [
+        "comedy",
+        "drama"
+      ],
+      "image": "jojo-rabbit.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jojo_Rabbit"
+    },
+    {
+      "name": "Bridesmaids",
+      "description": "Picked as maid of honor, a down-on-her-luck woman competes with a wealthy rival to plan her best friend's wedding.",
+      "age": 16,
+      "time": "2h 5m",
+      "releaseDate": "2011-04-28",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Kristen Wiig",
+          "role": ""
+        },
+        {
+          "name": "Maya Rudolph",
+          "role": ""
+        },
+        {
+          "name": "Rose Byrne",
+          "role": ""
+        },
+        {
+          "name": "Wendi McLendon-Covey",
+          "role": ""
+        },
+        {
+          "name": "Ellie Kemper",
+          "role": ""
+        },
+        {
+          "name": "Melissa McCarthy",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Female buddy, Romantic comedy",
+        "language": "English",
+        "director": "Paul Feig",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1478338"
+      },
+      "author": "Paul Feig",
+      "rows": [
+        "comedy"
+      ],
+      "image": "bridesmaids-2011-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bridesmaids_(2011_film)"
+    },
+    {
+      "name": "Crazy Rich Asians",
+      "description": "A New York economics professor travels to Singapore with her boyfriend and discovers his family is among the richest in Asia.",
+      "age": 13,
+      "time": "1h 56m",
+      "releaseDate": "2018-08-17",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Constance Wu",
+          "role": ""
+        },
+        {
+          "name": "Henry Golding",
+          "role": ""
+        },
+        {
+          "name": "Gemma Chan",
+          "role": ""
+        },
+        {
+          "name": "Lisa Lu",
+          "role": ""
+        },
+        {
+          "name": "Awkwafina",
+          "role": ""
+        },
+        {
+          "name": "Ken Jeong",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Romantic comedy",
+        "language": "English",
+        "director": "Jon M. Chu",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt3104988"
+      },
+      "author": "Jon M. Chu",
+      "rows": [
+        "romance",
+        "comedy"
+      ],
+      "image": "crazy-rich-asians.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians"
+    },
+    {
+      "name": "The Shawshank Redemption",
+      "description": "A banker sentenced to life in prison for murders he did not commit forms a lasting friendship and never gives up hope.",
+      "age": 16,
+      "time": "2h 22m",
+      "releaseDate": "1994-09-10",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Tim Robbins",
+          "role": "Andy Dufresne"
+        },
+        {
+          "name": "Morgan Freeman",
+          "role": "Ellis Boyd \"Red\" Redding"
+        },
+        {
+          "name": "Bob Gunton",
+          "role": "Samuel Norton"
+        },
+        {
+          "name": "William Sadler",
+          "role": "Heywood"
+        },
+        {
+          "name": "Clancy Brown",
+          "role": "Byron Hadley"
+        },
+        {
+          "name": "Gil Bellows",
+          "role": "Tommy Williams"
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Buddy, Prison",
+        "language": "English",
+        "director": "Frank Darabont",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0111161"
+      },
+      "author": "Frank Darabont",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "image": "the-shawshank-redemption.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption"
+    },
+    {
+      "name": "Forrest Gump",
+      "description": "A kind-hearted man with a simple outlook witnesses and shapes decades of American history while never forgetting his first love.",
+      "age": 13,
+      "time": "2h 22m",
+      "releaseDate": "1994-06-23",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Tom Hanks",
+          "role": "Forrest Gump"
+        },
+        {
+          "name": "Robin Wright",
+          "role": "Jenny Curran"
+        },
+        {
+          "name": "Gary Sinise",
+          "role": "Lieutenant Dan Taylor"
+        },
+        {
+          "name": "Mykelti Williamson",
+          "role": "Benjamin Buford \"Bubba\" Blue"
+        },
+        {
+          "name": "Sally Field",
+          "role": "Mrs. Gump"
+        }
+      ],
+      "properties": {
+        "genre": "Coming-of-age, Flashback, Comedy",
+        "language": "English",
+        "director": "Robert Zemeckis",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0109830"
+      },
+      "author": "Robert Zemeckis",
+      "rows": [
+        "drama",
+        "romance"
+      ],
+      "image": "forrest-gump.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forrest_Gump"
+    },
+    {
+      "name": "Parasite",
+      "description": "A struggling family schemes its way into working for a wealthy household, until an unexpected discovery threatens everything.",
+      "age": 16,
+      "time": "2h 12m",
+      "releaseDate": "2019-05-21",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Song Kang-ho",
+          "role": ""
+        },
+        {
+          "name": "Lee Sun-kyun",
+          "role": ""
+        },
+        {
+          "name": "Cho Yeo-jeong",
+          "role": ""
+        },
+        {
+          "name": "Choi Woo-shik",
+          "role": ""
+        },
+        {
+          "name": "Park So-dam",
+          "role": ""
+        },
+        {
+          "name": "Jang Hye-jin",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy drama, Black comedy, Thriller",
+        "language": "Korean",
+        "director": "Bong Joon-ho",
+        "country": "South Korea",
+        "rating": "R",
+        "imdb": "tt6751668"
+      },
+      "author": "Bong Joon-ho",
+      "rows": [
+        "thriller",
+        "acclaimed"
+      ],
+      "image": "parasite-2019-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+    },
+    {
+      "name": "Whiplash",
+      "description": "An ambitious young jazz drummer is pushed to his limits by a ruthless instructor at an elite music conservatory.",
+      "age": 16,
+      "time": "1h 46m",
+      "releaseDate": "2014-01-16",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Miles Teller",
+          "role": ""
+        },
+        {
+          "name": "J. K. Simmons",
+          "role": ""
+        },
+        {
+          "name": "Paul Reiser",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Musical, Drama",
+        "language": "English",
+        "director": "Damien Chazelle",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2582802"
+      },
+      "author": "Damien Chazelle",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "image": "whiplash-2014-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)"
+    },
+    {
+      "name": "The Social Network",
+      "description": "Harvard student Mark Zuckerberg creates Facebook and finds himself at the center of lawsuits from friends and rivals.",
+      "age": 13,
+      "time": "2h 1m",
+      "releaseDate": "2010-09-24",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jesse Eisenberg",
+          "role": "Mark Zuckerberg"
+        },
+        {
+          "name": "Andrew Garfield",
+          "role": "Eduardo Saverin"
+        },
+        {
+          "name": "Justin Timberlake",
+          "role": "Sean Parker"
+        },
+        {
+          "name": "Armie Hammer",
+          "role": "Cameron Winklevoss"
+        },
+        {
+          "name": "Max Minghella",
+          "role": "Divya Narendra"
+        }
+      ],
+      "properties": {
+        "genre": "Biographical, Trial, Drama",
+        "language": "English",
+        "director": "David Fincher",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt1285016"
+      },
+      "author": "David Fincher",
+      "rows": [
+        "drama"
+      ],
+      "image": "the-social-network.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Social_Network"
+    },
+    {
+      "name": "Schindler's List",
+      "description": "German industrialist Oskar Schindler saves more than a thousand Jewish refugees during the Holocaust by employing them in his factories.",
+      "age": 16,
+      "time": "3h 15m",
+      "releaseDate": "1993-12-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Liam Neeson",
+          "role": "Oskar Schindler"
+        },
+        {
+          "name": "Ben Kingsley",
+          "role": "Itzhak Stern"
+        },
+        {
+          "name": "Ralph Fiennes",
+          "role": "Amon Göth"
+        },
+        {
+          "name": "Caroline Goodall",
+          "role": "Emilie Schindler"
+        },
+        {
+          "name": "Jonathan Sagall",
+          "role": "Poldek Pfefferberg"
+        },
+        {
+          "name": "Embeth Davidtz",
+          "role": "Helen Hirsch"
+        }
+      ],
+      "properties": {
+        "genre": "Anti-war, Biographical, Drama",
+        "language": "English",
+        "director": "Steven Spielberg",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0108052"
+      },
+      "author": "Steven Spielberg",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "image": "schindler-s-list.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Schindler's_List"
+    },
+    {
+      "name": "12 Years a Slave",
+      "description": "Solomon Northup, a free Black man from New York, is abducted and sold into slavery in the American South.",
+      "age": 16,
+      "time": "2h 13m",
+      "releaseDate": "2013-08-30",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Chiwetel Ejiofor",
+          "role": "Solomon Northup"
+        },
+        {
+          "name": "Michael Fassbender",
+          "role": "Edwin Epps"
+        },
+        {
+          "name": "Benedict Cumberbatch",
+          "role": "William Ford"
+        },
+        {
+          "name": "Paul Dano",
+          "role": "John Tibeats"
+        },
+        {
+          "name": "Paul Giamatti",
+          "role": "Theophilus Freeman"
+        },
+        {
+          "name": "Lupita Nyong'o",
+          "role": "Patsey"
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Biographical",
+        "language": "English",
+        "director": "Steve McQueen",
+        "country": "United Kingdom",
+        "imdb": "tt2024544"
+      },
+      "author": "Steve McQueen",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "image": "12-years-a-slave-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)"
+    },
+    {
+      "name": "Moonlight",
+      "description": "Three chapters in the life of Chiron, a young Black man growing up in Miami, as he searches for identity and connection.",
+      "age": 16,
+      "time": "1h 51m",
+      "releaseDate": "2016-09-02",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Trevante Rhodes",
+          "role": ""
+        },
+        {
+          "name": "André Holland",
+          "role": ""
+        },
+        {
+          "name": "Janelle Monáe",
+          "role": ""
+        },
+        {
+          "name": "Ashton Sanders",
+          "role": ""
+        },
+        {
+          "name": "Jharrel Jerome",
+          "role": ""
+        },
+        {
+          "name": "Naomie Harris",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Drama, LGBTQ-related, Coming-of-age",
+        "language": "English",
+        "director": "Barry Jenkins",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt4975722"
+      },
+      "author": "Barry Jenkins",
+      "rows": [
+        "drama",
+        "acclaimed"
+      ],
+      "image": "moonlight-2016-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Moonlight_(2016_film)"
+    },
+    {
+      "name": "The Green Mile",
+      "description": "A death-row guard in 1930s Louisiana comes to believe that one of his prisoners has a miraculous gift.",
+      "age": 16,
+      "time": "3h 9m",
+      "releaseDate": "1999-12-10",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Tom Hanks",
+          "role": ""
+        },
+        {
+          "name": "David Morse",
+          "role": ""
+        },
+        {
+          "name": "Bonnie Hunt",
+          "role": ""
+        },
+        {
+          "name": "Michael Clarke Duncan",
+          "role": ""
+        },
+        {
+          "name": "James Cromwell",
+          "role": ""
+        },
+        {
+          "name": "Michael Jeter",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Flashback, Fantasy",
+        "language": "English",
+        "director": "Frank Darabont",
+        "country": "United States",
+        "imdb": "tt0120689"
+      },
+      "author": "Frank Darabont",
+      "rows": [
+        "drama"
+      ],
+      "image": "the-green-mile-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Green_Mile_(film)"
+    },
+    {
+      "name": "Good Will Hunting",
+      "description": "A janitor at MIT with a genius for mathematics works with a therapist to confront his past and decide his future.",
+      "age": 16,
+      "time": "2h 6m",
+      "releaseDate": "1997-12-05",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Robin Williams",
+          "role": "Sean Maguire"
+        },
+        {
+          "name": "Matt Damon",
+          "role": ""
+        },
+        {
+          "name": "Ben Affleck",
+          "role": "Chuckie Sullivan"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "role": ""
+        },
+        {
+          "name": "Minnie Driver",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Romance, Coming-of-age, Drama",
+        "language": "English",
+        "director": "Gus Van Sant",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0119217"
+      },
+      "author": "Gus Van Sant",
+      "rows": [
+        "drama"
+      ],
+      "image": "good-will-hunting.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Good_Will_Hunting"
+    },
+    {
+      "name": "CODA",
+      "description": "The only hearing member of a deaf fishing family discovers a passion for singing and must choose between her dreams and her family.",
+      "age": 13,
+      "time": "1h 51m",
+      "releaseDate": "2021-01-28",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Emilia Jones",
+          "role": ""
+        },
+        {
+          "name": "Eugenio Derbez",
+          "role": ""
+        },
+        {
+          "name": "Troy Kotsur",
+          "role": ""
+        },
+        {
+          "name": "Ferdia Walsh-Peelo",
+          "role": ""
+        },
+        {
+          "name": "Daniel Durant",
+          "role": ""
+        },
+        {
+          "name": "Marlee Matlin",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy drama, Musical",
+        "language": "American Sign Language",
+        "director": "Siân Héder",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt10366460"
+      },
+      "author": "Siân Héder",
+      "rows": [
+        "drama",
+        "family"
+      ],
+      "image": "coda-2021-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/CODA_(2021_film)"
+    },
+    {
+      "name": "Past Lives",
+      "description": "Two childhood friends separated when one emigrates from Seoul reunite in New York two decades later for one fateful week.",
+      "age": 13,
+      "time": "1h 46m",
+      "releaseDate": "2023-01-21",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Greta Lee",
+          "role": "Nora"
+        },
+        {
+          "name": "Teo Yoo",
+          "role": ""
+        },
+        {
+          "name": "John Magaro",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Drama",
+        "language": "English",
+        "director": "Celine Song",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt13238346"
+      },
+      "author": "Celine Song",
+      "rows": [
+        "romance",
+        "drama"
+      ],
+      "image": "past-lives-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Past_Lives_(film)"
+    },
+    {
+      "name": "La La Land",
+      "description": "A jazz pianist and an aspiring actress fall in love in Los Angeles while chasing their dreams.",
+      "age": 13,
+      "time": "2h 8m",
+      "releaseDate": "2016-08-31",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Ryan Gosling",
+          "role": "Seb Wilder"
+        },
+        {
+          "name": "Emma Stone",
+          "role": "Mia Dolan"
+        },
+        {
+          "name": "John Legend",
+          "role": ""
+        },
+        {
+          "name": "Rosemarie DeWitt",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Romance, Comedy drama, Comedy",
+        "language": "English",
+        "director": "Damien Chazelle",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt3783958"
+      },
+      "author": "Damien Chazelle",
+      "rows": [
+        "romance",
+        "acclaimed"
+      ],
+      "image": "la-la-land.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/La_La_Land"
+    },
+    {
+      "name": "Titanic",
+      "description": "A young aristocrat falls for a poor artist aboard the ill-fated maiden voyage of the RMS Titanic.",
+      "age": 13,
+      "time": "3h 15m",
+      "releaseDate": "1997-11-01",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Jack Dawson"
+        },
+        {
+          "name": "Kate Winslet",
+          "role": "Rose DeWitt Bukater"
+        },
+        {
+          "name": "Billy Zane",
+          "role": "Caledon Hockley"
+        },
+        {
+          "name": "Kathy Bates",
+          "role": "Margaret Molly Brown"
+        },
+        {
+          "name": "Frances Fisher",
+          "role": "Ruth DeWitt Bukater"
+        },
+        {
+          "name": "Bernard Hill",
+          "role": "Captain Edward John Smith"
+        }
+      ],
+      "properties": {
+        "genre": "Disaster, Drama, Romance",
+        "language": "English",
+        "director": "James Cameron",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0120338"
+      },
+      "author": "James Cameron",
+      "rows": [
+        "romance",
+        "drama"
+      ],
+      "image": "titanic-1997-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+    },
+    {
+      "name": "The Notebook",
+      "description": "A poor young man and a rich young woman fall in love one summer in 1940s South Carolina, only to be torn apart by class and war.",
+      "age": 13,
+      "time": "2h 3m",
+      "releaseDate": "2004-05-20",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Ryan Gosling",
+          "role": ""
+        },
+        {
+          "name": "Rachel McAdams",
+          "role": ""
+        },
+        {
+          "name": "James Garner",
+          "role": ""
+        },
+        {
+          "name": "Gena Rowlands",
+          "role": ""
+        },
+        {
+          "name": "James Marsden",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Romance, Drama, Coming-of-age",
+        "language": "English",
+        "director": "Nick Cassavetes",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt0332280"
+      },
+      "author": "Nick Cassavetes",
+      "rows": [
+        "romance"
+      ],
+      "image": "the-notebook.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Notebook"
+    },
+    {
+      "name": "Pride & Prejudice",
+      "description": "Spirited Elizabeth Bennet clashes with the proud, wealthy Mr. Darcy in Jane Austen's classic tale of love and misunderstanding.",
+      "age": 7,
+      "time": "2h 7m",
+      "releaseDate": "2005-09-16",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Keira Knightley",
+          "role": "Elizabeth Bennet"
+        },
+        {
+          "name": "Matthew Macfadyen",
+          "role": "Mr. Darcy"
+        },
+        {
+          "name": "Brenda Blethyn",
+          "role": "Mrs Bennet"
+        },
+        {
+          "name": "Donald Sutherland",
+          "role": "Mr Bennet"
+        },
+        {
+          "name": "Rosamund Pike",
+          "role": "Jane Bennet"
+        },
+        {
+          "name": "Jena Malone",
+          "role": "Lydia Bennet"
+        }
+      ],
+      "properties": {
+        "genre": "Drama, Romance",
+        "language": "English",
+        "director": "Joe Wright",
+        "country": "United Kingdom",
+        "rating": "PG",
+        "imdb": "tt0414387"
+      },
+      "author": "Joe Wright",
+      "rows": [
+        "romance"
+      ],
+      "image": "pride-prejudice-2005-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pride_&_Prejudice_(2005_film)"
+    },
+    {
+      "name": "About Time",
+      "description": "At 21, Tim learns that the men in his family can travel back in time, and he uses the gift to try to win the woman he loves.",
+      "age": 16,
+      "time": "2h 3m",
+      "releaseDate": "2013-09-04",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Domhnall Gleeson",
+          "role": ""
+        },
+        {
+          "name": "Rachel McAdams",
+          "role": ""
+        },
+        {
+          "name": "Bill Nighy",
+          "role": ""
+        },
+        {
+          "name": "Tom Hollander",
+          "role": ""
+        },
+        {
+          "name": "Margot Robbie",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Science fiction, Romance, Drama",
+        "language": "German",
+        "director": "Richard Curtis",
+        "country": "United Kingdom",
+        "imdb": "tt2194499"
+      },
+      "author": "Richard Curtis",
+      "rows": [
+        "romance",
+        "comedy"
+      ],
+      "image": "about-time-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/About_Time_(2013_film)"
+    },
+    {
+      "name": "Before Sunrise",
+      "description": "An American man and a French woman meet on a train and spend one night walking and talking through Vienna.",
+      "age": 16,
+      "time": "1h 37m",
+      "releaseDate": "1995-01-27",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Ethan Hawke",
+          "role": ""
+        },
+        {
+          "name": "Julie Delpy",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Romance, Drama",
+        "language": "English",
+        "director": "Richard Linklater",
+        "country": "Austria",
+        "rating": "R",
+        "imdb": "tt0112471"
+      },
+      "author": "Richard Linklater",
+      "rows": [
+        "romance"
+      ],
+      "image": "before-sunrise.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Before_Sunrise"
+    },
+    {
+      "name": "Se7en",
+      "description": "Two detectives hunt a serial killer who stages his murders after the seven deadly sins.",
+      "age": 16,
+      "time": "2h 7m",
+      "releaseDate": "1995-09-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Brad Pitt",
+          "role": "David Mills"
+        },
+        {
+          "name": "Morgan Freeman",
+          "role": "William Somerset"
+        },
+        {
+          "name": "Gwyneth Paltrow",
+          "role": "Tracy Mills"
+        },
+        {
+          "name": "John C. McGinley",
+          "role": "California"
+        }
+      ],
+      "properties": {
+        "genre": "Crime, Mystery, Buddy cop",
+        "language": "English",
+        "director": "David Fincher",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0114369"
+      },
+      "author": "David Fincher",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "image": "se7en-1995-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seven_(1995_film)"
+    },
+    {
+      "name": "The Silence of the Lambs",
+      "description": "An FBI trainee seeks the help of imprisoned cannibal Dr. Hannibal Lecter to catch another serial killer.",
+      "age": 16,
+      "time": "1h 58m",
+      "releaseDate": "1991-01-30",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jodie Foster",
+          "role": "Clarice Starling"
+        },
+        {
+          "name": "Anthony Hopkins",
+          "role": "Hannibal Lecter"
+        },
+        {
+          "name": "Scott Glenn",
+          "role": "Jack Crawford"
+        },
+        {
+          "name": "Ted Levine",
+          "role": "Buffalo Bill"
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Horror, Psychological horror",
+        "language": "English",
+        "director": "Jonathan Demme",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0102926"
+      },
+      "author": "Jonathan Demme",
+      "rows": [
+        "thriller",
+        "crime",
+        "acclaimed"
+      ],
+      "image": "the-silence-of-the-lambs-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)"
+    },
+    {
+      "name": "Gone Girl",
+      "description": "When his wife disappears on their fifth anniversary, a husband becomes the prime suspect in a media frenzy.",
+      "age": 16,
+      "time": "2h 29m",
+      "releaseDate": "2014-09-26",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Ben Affleck",
+          "role": "Nick Dunne"
+        },
+        {
+          "name": "Rosamund Pike",
+          "role": "Amy Dunne"
+        },
+        {
+          "name": "Neil Patrick Harris",
+          "role": "Desi Collings"
+        },
+        {
+          "name": "Tyler Perry",
+          "role": "Tanner Bolt"
+        },
+        {
+          "name": "Carrie Coon",
+          "role": "Margo Dunne"
+        }
+      ],
+      "properties": {
+        "genre": "Crime thriller, Crime, Drama",
+        "language": "English",
+        "director": "David Fincher",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2267998"
+      },
+      "author": "David Fincher",
+      "rows": [
+        "thriller"
+      ],
+      "image": "gone-girl-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gone_Girl_(film)"
+    },
+    {
+      "name": "Prisoners",
+      "description": "When his young daughter and her friend go missing, a desperate father takes matters into his own hands.",
+      "age": 16,
+      "time": "2h 33m",
+      "releaseDate": "2013-08-30",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Hugh Jackman",
+          "role": ""
+        },
+        {
+          "name": "Jake Gyllenhaal",
+          "role": ""
+        },
+        {
+          "name": "Viola Davis",
+          "role": ""
+        },
+        {
+          "name": "Maria Bello",
+          "role": ""
+        },
+        {
+          "name": "Terrence Howard",
+          "role": ""
+        },
+        {
+          "name": "Melissa Leo",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Crime, Drama, Vigilante",
+        "language": "English",
+        "director": "Denis Villeneuve",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1392214"
+      },
+      "author": "Denis Villeneuve",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "image": "prisoners-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prisoners_(2013_film)"
+    },
+    {
+      "name": "Shutter Island",
+      "description": "Two U.S. marshals investigate the disappearance of a patient from a hospital for the criminally insane on a remote island.",
+      "age": 16,
+      "time": "2h 19m",
+      "releaseDate": "2010-02-13",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Edward \"Teddy\" Daniels"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "role": "Chuck Aule"
+        },
+        {
+          "name": "Ben Kingsley",
+          "role": "Dr. John Cawley"
+        },
+        {
+          "name": "Michelle Williams",
+          "role": "Dolores Chanal"
+        },
+        {
+          "name": "Emily Mortimer",
+          "role": "The Nurse Portraying Rachel Solando"
+        },
+        {
+          "name": "Patricia Clarkson",
+          "role": "Rachel Solando"
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Drama, Crime thriller",
+        "language": "English",
+        "director": "Martin Scorsese",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1130884"
+      },
+      "author": "Martin Scorsese",
+      "rows": [
+        "thriller"
+      ],
+      "image": "shutter-island-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shutter_Island_(film)"
+    },
+    {
+      "name": "Nightcrawler",
+      "description": "A driven young man breaks into the cutthroat world of Los Angeles crime journalism, and will cross any line for the shot.",
+      "age": 16,
+      "time": "1h 57m",
+      "releaseDate": "2014-09-05",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Jake Gyllenhaal",
+          "role": ""
+        },
+        {
+          "name": "Rene Russo",
+          "role": ""
+        },
+        {
+          "name": "Riz Ahmed",
+          "role": ""
+        },
+        {
+          "name": "Bill Paxton",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Neo-noir, Thriller, Drama",
+        "language": "English",
+        "director": "Dan Gilroy",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt2872718"
+      },
+      "author": "Dan Gilroy",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "image": "nightcrawler-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nightcrawler_(film)"
+    },
+    {
+      "name": "Zodiac",
+      "description": "A cartoonist, a reporter and a detective become obsessed with unmasking the Zodiac Killer in 1970s San Francisco.",
+      "age": 16,
+      "time": "2h 38m",
+      "releaseDate": "2007-03-02",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jake Gyllenhaal",
+          "role": "Robert Graysmith"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "role": "Inspector Dave Toschi"
+        },
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Paul Avery"
+        },
+        {
+          "name": "Anthony Edwards",
+          "role": "Inspector Bill Armstrong"
+        },
+        {
+          "name": "Brian Cox",
+          "role": "Melvin Belli"
+        },
+        {
+          "name": "Elias Koteas",
+          "role": "Sergeant Jack Mulanax"
+        }
+      ],
+      "properties": {
+        "genre": "Crime thriller, Docudrama, Mystery",
+        "language": "English",
+        "director": "David Fincher",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0443706"
+      },
+      "author": "David Fincher",
+      "rows": [
+        "thriller",
+        "crime"
+      ],
+      "image": "zodiac-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zodiac_(film)"
+    },
+    {
+      "name": "No Country for Old Men",
+      "description": "A hunter stumbles upon drug money in the Texas desert and is pursued by a relentless, cold-blooded hitman.",
+      "age": 16,
+      "time": "2h 2m",
+      "releaseDate": "2007-05-19",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Tommy Lee Jones",
+          "role": "Ed Tom Bell"
+        },
+        {
+          "name": "Javier Bardem",
+          "role": "Anton Chigurh"
+        },
+        {
+          "name": "Josh Brolin",
+          "role": "Llewelyn Moss"
+        },
+        {
+          "name": "Kelly Macdonald",
+          "role": "Carla Jean Moss"
+        },
+        {
+          "name": "Woody Harrelson",
+          "role": "Carson Wells"
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Western, Drama",
+        "language": "English",
+        "director": "Ethan Coen, Joel Coen",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0477348"
+      },
+      "author": "Ethan Coen, Joel Coen",
+      "rows": [
+        "thriller",
+        "crime",
+        "acclaimed"
+      ],
+      "image": "no-country-for-old-men.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/No_Country_for_Old_Men"
+    },
+    {
+      "name": "Memento",
+      "description": "A man who cannot form new memories uses notes and tattoos to hunt for his wife's killer.",
+      "age": 16,
+      "time": "1h 53m",
+      "releaseDate": "2000-09-05",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Guy Pearce",
+          "role": "Leonard Shelby"
+        },
+        {
+          "name": "Carrie-Anne Moss",
+          "role": ""
+        },
+        {
+          "name": "Joe Pantoliano",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Neo-noir, Mystery, Flashback",
+        "language": "English",
+        "director": "Christopher Nolan",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0209144"
+      },
+      "author": "Christopher Nolan",
+      "rows": [
+        "thriller"
+      ],
+      "image": "memento-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Memento_(film)"
+    },
+    {
+      "name": "Get Out",
+      "description": "A young Black man visits his white girlfriend's family estate, where the weekend becomes more disturbing by the hour.",
+      "age": 16,
+      "time": "1h 44m",
+      "releaseDate": "2017-01-24",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Daniel Kaluuya",
+          "role": ""
+        },
+        {
+          "name": "Allison Williams",
+          "role": ""
+        },
+        {
+          "name": "Bradley Whitford",
+          "role": ""
+        },
+        {
+          "name": "Caleb Landry Jones",
+          "role": ""
+        },
+        {
+          "name": "Stephen Root",
+          "role": ""
+        },
+        {
+          "name": "Catherine Keener",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Mystery, Comedy horror",
+        "language": "English",
+        "director": "Jordan Peele",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt5052448"
+      },
+      "author": "Jordan Peele",
+      "rows": [
+        "horror",
+        "thriller"
+      ],
+      "image": "get-out.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Get_Out"
+    },
+    {
+      "name": "Hereditary",
+      "description": "After the family matriarch dies, her daughter's family begins to unravel as terrifying secrets about their ancestry come to light.",
+      "age": 16,
+      "time": "2h 7m",
+      "releaseDate": "2018-01-21",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Toni Collette",
+          "role": ""
+        },
+        {
+          "name": "Alex Wolff",
+          "role": ""
+        },
+        {
+          "name": "Milly Shapiro",
+          "role": ""
+        },
+        {
+          "name": "Ann Dowd",
+          "role": ""
+        },
+        {
+          "name": "Gabriel Byrne",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Drama",
+        "language": "English",
+        "director": "Ari Aster",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt7784604"
+      },
+      "author": "Ari Aster",
+      "rows": [
+        "horror"
+      ],
+      "image": "hereditary-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hereditary_(film)"
+    },
+    {
+      "name": "A Quiet Place",
+      "description": "A family must live in silence to hide from creatures that hunt by sound.",
+      "age": 13,
+      "time": "1h 30m",
+      "releaseDate": "2018-04-05",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Emily Blunt",
+          "role": ""
+        },
+        {
+          "name": "John Krasinski",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Thriller, Science fiction",
+        "language": "English",
+        "director": "John Krasinski",
+        "country": "United States",
+        "rating": "PG-13",
+        "imdb": "tt6644200"
+      },
+      "author": "John Krasinski",
+      "rows": [
+        "horror"
+      ],
+      "image": "a-quiet-place.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Quiet_Place"
+    },
+    {
+      "name": "It",
+      "description": "A group of bullied kids in Derry, Maine, band together to face a shapeshifting monster that appears as a clown.",
+      "age": 16,
+      "time": "2h 15m",
+      "releaseDate": "2017-09-07",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Jaeden Lieberher",
+          "role": ""
+        },
+        {
+          "name": "Bill Skarsgård",
+          "role": "Pennywise"
+        }
+      ],
+      "properties": {
+        "genre": "Supernatural horror, Psychological thriller, Horror",
+        "language": "English",
+        "director": "Andy Muschietti",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1396484"
+      },
+      "author": "Andy Muschietti",
+      "rows": [
+        "horror"
+      ],
+      "image": "it-2017-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/It_(2017_film)"
+    },
+    {
+      "name": "The Conjuring",
+      "description": "Paranormal investigators Ed and Lorraine Warren help a family terrorized by a dark presence in their farmhouse.",
+      "age": 16,
+      "time": "1h 52m",
+      "releaseDate": "2013-06-08",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Vera Farmiga",
+          "role": ""
+        },
+        {
+          "name": "Patrick Wilson",
+          "role": ""
+        },
+        {
+          "name": "Ron Livingston",
+          "role": ""
+        },
+        {
+          "name": "Lili Taylor",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Thriller, Ghost",
+        "language": "English",
+        "director": "James Wan",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt1457767"
+      },
+      "author": "James Wan",
+      "rows": [
+        "horror"
+      ],
+      "image": "the-conjuring.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Conjuring"
+    },
+    {
+      "name": "The Shining",
+      "description": "A writer takes a job as winter caretaker of an isolated hotel, where a sinister presence drives him toward violence.",
+      "age": 16,
+      "time": "2h 24m",
+      "releaseDate": "1980-05-23",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Jack Nicholson",
+          "role": "Jack Torrance"
+        },
+        {
+          "name": "Shelley Duvall",
+          "role": "Wendy Torrance"
+        },
+        {
+          "name": "Scatman Crothers",
+          "role": "Dick Hallorann"
+        },
+        {
+          "name": "Danny Lloyd",
+          "role": "Danny Torrance"
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Psychological horror, Drama",
+        "language": "English",
+        "director": "Stanley Kubrick",
+        "country": "United Kingdom",
+        "rating": "R",
+        "imdb": "tt0081505"
+      },
+      "author": "Stanley Kubrick",
+      "rows": [
+        "horror"
+      ],
+      "image": "the-shining-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Shining_(film)"
+    },
+    {
+      "name": "Us",
+      "description": "A family's beach vacation turns into a nightmare when they are confronted by menacing doppelgangers of themselves.",
+      "age": 16,
+      "time": "1h 56m",
+      "releaseDate": "2019-03-20",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Lupita Nyong'o",
+          "role": ""
+        },
+        {
+          "name": "Winston Duke",
+          "role": ""
+        },
+        {
+          "name": "Elisabeth Moss",
+          "role": ""
+        },
+        {
+          "name": "Tim Heidecker",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Thriller, Horror, Psychological horror fiction",
+        "language": "English",
+        "director": "Jordan Peele",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt6857112"
+      },
+      "author": "Jordan Peele",
+      "rows": [
+        "horror"
+      ],
+      "image": "us-2019-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Us_(2019_film)"
+    },
+    {
+      "name": "Nope",
+      "description": "Siblings who run a horse ranch in inland California discover something strange and sinister in the skies above.",
+      "age": 16,
+      "time": "2h 10m",
+      "releaseDate": "2022-07-22",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Daniel Kaluuya",
+          "role": ""
+        },
+        {
+          "name": "Keke Palmer",
+          "role": ""
+        },
+        {
+          "name": "Steven Yeun",
+          "role": ""
+        },
+        {
+          "name": "Michael Wincott",
+          "role": ""
+        },
+        {
+          "name": "Brandon Perea",
+          "role": ""
+        },
+        {
+          "name": "Keith David",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Thriller, Mystery",
+        "language": "English",
+        "director": "Jordan Peele",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt10954984"
+      },
+      "author": "Jordan Peele",
+      "rows": [
+        "horror",
+        "scifi"
+      ],
+      "image": "nope-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nope_(film)"
+    },
+    {
+      "name": "Talk to Me",
+      "description": "A group of friends discover how to conjure spirits using an embalmed hand, until one of them goes too far.",
+      "age": 16,
+      "time": "1h 34m",
+      "releaseDate": "2022-10-30",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "{{Plain list",
+          "role": ""
+        },
+        {
+          "name": "Sophie Wilde",
+          "role": ""
+        },
+        {
+          "name": "Alexandra Jensen",
+          "role": ""
+        },
+        {
+          "name": "Joe Bird",
+          "role": ""
+        },
+        {
+          "name": "Otis Dhanji",
+          "role": ""
+        },
+        {
+          "name": "Miranda Otto",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Horror, Thriller",
+        "language": "English",
+        "director": "Danny Philippou, Michael Philippou",
+        "country": "Australia",
+        "rating": "R",
+        "imdb": "tt10638522"
+      },
+      "author": "Danny Philippou, Michael Philippou",
+      "rows": [
+        "horror"
+      ],
+      "image": "talk-to-me-2022-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Talk_to_Me_(2022_film)"
+    },
+    {
+      "name": "Toy Story",
+      "description": "A cowboy doll feels threatened when a flashy new space-ranger action figure becomes his owner's favorite toy.",
+      "age": 7,
+      "time": "1h 21m",
+      "releaseDate": "1995-11-22",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Tom Hanks",
+          "role": "Woody"
+        },
+        {
+          "name": "Tim Allen",
+          "role": "Buzz Lightyear"
+        },
+        {
+          "name": "Annie Potts",
+          "role": "Bo Peep"
+        },
+        {
+          "name": "John Ratzenberger",
+          "role": "Hamm"
+        },
+        {
+          "name": "Don Rickles",
+          "role": "Mr. Potato Head"
+        },
+        {
+          "name": "Wallace Shawn",
+          "role": "Rex"
+        }
+      ],
+      "properties": {
+        "genre": "Buddy, Fantasy, Adventure",
+        "language": "English",
+        "director": "John Lasseter",
+        "country": "United States",
+        "rating": "G",
+        "imdb": "tt0114709"
+      },
+      "author": "John Lasseter",
+      "rows": [
+        "family"
+      ],
+      "image": "toy-story.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Toy_Story"
+    },
+    {
+      "name": "Spirited Away",
+      "description": "A young girl wanders into a world of spirits and must work in a bathhouse for gods to free her parents.",
+      "age": 7,
+      "time": "2h 5m",
+      "releaseDate": "2001-07-20",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Rumi Hiiragi",
+          "role": "Chihiro Ogino"
+        },
+        {
+          "name": "Miyu Irino",
+          "role": "Haku"
+        },
+        {
+          "name": "Mari Natsuki",
+          "role": "Yubaba"
+        },
+        {
+          "name": "Takashi Naito",
+          "role": ""
+        },
+        {
+          "name": "Yasuko Sawaguchi",
+          "role": ""
+        },
+        {
+          "name": "Tsunehiko Kamijō",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Fantasy, Fantasy anime and manga, Children's",
+        "language": "Japanese",
+        "director": "Hayao Miyazaki",
+        "country": "Japan",
+        "rating": "PG",
+        "imdb": "tt0245429"
+      },
+      "author": "Hayao Miyazaki",
+      "rows": [
+        "family",
+        "acclaimed"
+      ],
+      "image": "spirited-away.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spirited_Away"
+    },
+    {
+      "name": "Coco",
+      "description": "Aspiring musician Miguel is transported to the Land of the Dead, where he seeks his great-great-grandfather's help.",
+      "age": 7,
+      "time": "1h 49m",
+      "releaseDate": "2017-11-22",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Anthony Gonzalez",
+          "role": "Miguel"
+        },
+        {
+          "name": "Gael García Bernal",
+          "role": "Héctor"
+        },
+        {
+          "name": "Benjamin Bratt",
+          "role": "Ernesto de la Cruz"
+        },
+        {
+          "name": "Alanna Ubach",
+          "role": "Mamá Imelda"
+        }
+      ],
+      "properties": {
+        "genre": "Musical, Fantasy, Adventure",
+        "language": "English",
+        "director": "Lee Unkrich, Adrian Molina",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt2380307"
+      },
+      "author": "Lee Unkrich, Adrian Molina",
+      "rows": [
+        "family"
+      ],
+      "image": "coco-2017-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Coco_(2017_film)"
+    },
+    {
+      "name": "Up",
+      "description": "A 78-year-old widower ties thousands of balloons to his house and flies to South America, with a young stowaway on board.",
+      "age": 7,
+      "time": "1h 36m",
+      "releaseDate": "2009-05-13",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Ed Asner",
+          "role": "Carl Fredricksen"
+        },
+        {
+          "name": "Jordan Nagai",
+          "role": "Russell"
+        },
+        {
+          "name": "Christopher Plummer",
+          "role": "Charles Muntz"
+        },
+        {
+          "name": "Bob Peterson",
+          "role": "Dug"
+        }
+      ],
+      "properties": {
+        "genre": "Adventure, Comedy, Fantasy",
+        "language": "English",
+        "director": "Pete Docter, Bob Peterson",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt1049413"
+      },
+      "author": "Pete Docter, Bob Peterson",
+      "rows": [
+        "family"
+      ],
+      "image": "up-2009-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Up_(2009_film)"
+    },
+    {
+      "name": "Inside Out",
+      "description": "After her family moves to San Francisco, 11-year-old Riley's emotions, Joy, Sadness, Anger, Fear and Disgust, struggle to guide her.",
+      "age": 7,
+      "time": "1h 34m",
+      "releaseDate": "2015-05-18",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Amy Poehler",
+          "role": "joy"
+        },
+        {
+          "name": "Phyllis Smith",
+          "role": "sorrow"
+        },
+        {
+          "name": "Lewis Black",
+          "role": "anger"
+        },
+        {
+          "name": "Bill Hader",
+          "role": "fear"
+        },
+        {
+          "name": "Mindy Kaling",
+          "role": "disgust"
+        },
+        {
+          "name": "Richard Kind",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Comedy, Fantasy, Family",
+        "language": "English",
+        "director": "Pete Docter, Ronnie del Carmen",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt2096673"
+      },
+      "author": "Pete Docter, Ronnie del Carmen",
+      "rows": [
+        "family"
+      ],
+      "image": "inside-out.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inside_Out"
+    },
+    {
+      "name": "Frozen",
+      "description": "Fearless Anna sets off on a journey with an ice harvester and a talking snowman to find her sister Elsa, whose icy powers have trapped their kingdom in eternal winter.",
+      "age": 7,
+      "time": "1h 41m",
+      "releaseDate": "2013-11-10",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Kristen Bell",
+          "role": "Anna"
+        },
+        {
+          "name": "Idina Menzel",
+          "role": "Elsa"
+        },
+        {
+          "name": "Jonathan Groff",
+          "role": "Kristoff"
+        },
+        {
+          "name": "Josh Gad",
+          "role": "Olaf"
+        },
+        {
+          "name": "Santino Fontana",
+          "role": "Hans"
+        }
+      ],
+      "properties": {
+        "genre": "Comedy drama, Musical, Comedy",
+        "language": "English",
+        "director": "Chris Buck, Jennifer Lee",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt2294629"
+      },
+      "author": "Chris Buck, Jennifer Lee",
+      "rows": [
+        "family"
+      ],
+      "image": "frozen-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+    },
+    {
+      "name": "The Lion King",
+      "description": "Lion cub Simba flees his kingdom after his father's death, but must one day return to reclaim his place as king.",
+      "age": 7,
+      "time": "1h 28m",
+      "releaseDate": "1994-06-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Matthew Broderick",
+          "role": "Simba"
+        },
+        {
+          "name": "James Earl Jones",
+          "role": "Mufasa"
+        },
+        {
+          "name": "Jeremy Irons",
+          "role": "Scar"
+        },
+        {
+          "name": "Jonathan Taylor Thomas",
+          "role": "Simba"
+        },
+        {
+          "name": "Moira Kelly",
+          "role": "Nala"
+        },
+        {
+          "name": "Niketa Calame",
+          "role": "Nala"
+        }
+      ],
+      "properties": {
+        "genre": "Musical, Drama, Adventure",
+        "language": "English",
+        "director": "Roger Allers, Rob Minkoff",
+        "country": "United States",
+        "rating": "G",
+        "imdb": "tt0110357"
+      },
+      "author": "Roger Allers, Rob Minkoff",
+      "rows": [
+        "family"
+      ],
+      "image": "the-lion-king.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Lion_King"
+    },
+    {
+      "name": "Shrek",
+      "description": "A grumpy ogre sets out to rescue a princess so he can get his swamp back, with a talkative donkey at his side.",
+      "age": 7,
+      "time": "1h 30m",
+      "releaseDate": "2001-04-22",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Mike Myers",
+          "role": "Shrek"
+        },
+        {
+          "name": "Eddie Murphy",
+          "role": "Donkey"
+        },
+        {
+          "name": "Cameron Diaz",
+          "role": "Princess Fiona"
+        },
+        {
+          "name": "John Lithgow",
+          "role": "Lord Farquaad"
+        }
+      ],
+      "properties": {
+        "genre": "Fantasy, Buddy, Fantasy comedy",
+        "language": "English",
+        "director": "Andrew Adamson, Vicky Jenson",
+        "country": "United States",
+        "rating": "PG",
+        "imdb": "tt0126029"
+      },
+      "author": "Andrew Adamson, Vicky Jenson",
+      "rows": [
+        "family",
+        "comedy"
+      ],
+      "image": "shrek.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shrek"
+    },
+    {
+      "name": "WALL-E",
+      "description": "A lonely trash-compacting robot on an abandoned Earth falls in love and follows her on a journey across the galaxy.",
+      "age": 7,
+      "time": "1h 38m",
+      "releaseDate": "2008-06-21",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Ben Burtt",
+          "role": "WALL·E"
+        },
+        {
+          "name": "Elissa Knight",
+          "role": "EVE"
+        },
+        {
+          "name": "Jeff Garlin",
+          "role": "Captain B. McCrea"
+        },
+        {
+          "name": "Fred Willard",
+          "role": ""
+        },
+        {
+          "name": "John Ratzenberger",
+          "role": ""
+        },
+        {
+          "name": "Kathy Najimy",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Romantic comedy, Post-apocalyptic, Science fiction comedy",
+        "language": "English",
+        "director": "Andrew Stanton",
+        "country": "United States",
+        "rating": "G",
+        "imdb": "tt0910970"
+      },
+      "author": "Andrew Stanton",
+      "rows": [
+        "family",
+        "scifi"
+      ],
+      "image": "wall-e.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/WALL-E"
+    },
+    {
+      "name": "Paddington 2",
+      "description": "Paddington takes on odd jobs to buy the perfect birthday present for Aunt Lucy, until the gift is stolen and he is wrongly accused.",
+      "age": 7,
+      "time": "1h 43m",
+      "releaseDate": "2017-11-05",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Hugh Bonneville",
+          "role": ""
+        },
+        {
+          "name": "Sally Hawkins",
+          "role": ""
+        },
+        {
+          "name": "Brendan Gleeson",
+          "role": ""
+        },
+        {
+          "name": "Julie Walters",
+          "role": ""
+        },
+        {
+          "name": "Jim Broadbent",
+          "role": ""
+        },
+        {
+          "name": "Peter Capaldi",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Family, Comedy, Adventure",
+        "language": "English",
+        "director": "Paul King",
+        "country": "United Kingdom",
+        "rating": "PG",
+        "imdb": "tt4468740"
+      },
+      "author": "Paul King",
+      "rows": [
+        "family",
+        "comedy"
+      ],
+      "image": "paddington-2.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paddington_2"
+    },
+    {
+      "name": "The Godfather",
+      "description": "The aging patriarch of a crime dynasty transfers control of his empire to his reluctant youngest son.",
+      "age": 16,
+      "time": "2h 55m",
+      "releaseDate": "1972-03-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Marlon Brando",
+          "role": "Vito Corleone"
+        },
+        {
+          "name": "Al Pacino",
+          "role": "Michael"
+        },
+        {
+          "name": "James Caan",
+          "role": "Sonny"
+        },
+        {
+          "name": "Richard Castellano",
+          "role": ""
+        },
+        {
+          "name": "Robert Duvall",
+          "role": "Tom Hagen"
+        },
+        {
+          "name": "Sterling Hayden",
+          "role": "Capt. McCluskey"
+        }
+      ],
+      "properties": {
+        "genre": "Epic, Gangster, Crime",
+        "language": "English",
+        "director": "Francis Ford Coppola",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0068646"
+      },
+      "author": "Francis Ford Coppola",
+      "rows": [
+        "crime",
+        "acclaimed"
+      ],
+      "image": "the-godfather.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Godfather"
+    },
+    {
+      "name": "Pulp Fiction",
+      "description": "The lives of two hitmen, a boxer, a gangster's wife and a pair of diner bandits intertwine in tales of violence and redemption.",
+      "age": 16,
+      "time": "2h 34m",
+      "releaseDate": "1994-05-21",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "John Travolta",
+          "role": "Vincent Vega"
+        },
+        {
+          "name": "Samuel L. Jackson",
+          "role": "Jules Winnfield"
+        },
+        {
+          "name": "Uma Thurman",
+          "role": "Mia Wallace"
+        },
+        {
+          "name": "Harvey Keitel",
+          "role": "Winston Wolfe"
+        },
+        {
+          "name": "Tim Roth",
+          "role": ""
+        },
+        {
+          "name": "Amanda Plummer",
+          "role": ""
+        }
+      ],
+      "properties": {
+        "genre": "Independent, Crime, Crime drama",
+        "language": "English",
+        "director": "Quentin Tarantino",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0110912"
+      },
+      "author": "Quentin Tarantino",
+      "rows": [
+        "crime"
+      ],
+      "image": "pulp-fiction.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pulp_Fiction"
+    },
+    {
+      "name": "Goodfellas",
+      "description": "The rise and fall of Henry Hill and his friends in the Italian-American mob over three decades.",
+      "age": 16,
+      "time": "2h 26m",
+      "releaseDate": "1990-09-08",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Robert De Niro",
+          "role": "Jimmy Conway"
+        },
+        {
+          "name": "Ray Liotta",
+          "role": "Henry Hill"
+        },
+        {
+          "name": "Joe Pesci",
+          "role": "Tommy DeVito"
+        },
+        {
+          "name": "Lorraine Bracco",
+          "role": "Karen Hill"
+        },
+        {
+          "name": "Paul Sorvino",
+          "role": "Paulie Cicero"
+        }
+      ],
+      "properties": {
+        "genre": "Biographical, Gangster, Crime thriller",
+        "language": "English",
+        "director": "Martin Scorsese",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0099685"
+      },
+      "author": "Martin Scorsese",
+      "rows": [
+        "crime"
+      ],
+      "image": "goodfellas.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Goodfellas"
+    },
+    {
+      "name": "The Departed",
+      "description": "An undercover cop and a mole in the police department race to expose each other inside Boston's Irish mob.",
+      "age": 16,
+      "time": "2h 31m",
+      "releaseDate": "2006-09-26",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "William „Billy“ Costigan"
+        },
+        {
+          "name": "Matt Damon",
+          "role": "Colin Sullivan"
+        },
+        {
+          "name": "Jack Nicholson",
+          "role": "Frank Costello"
+        },
+        {
+          "name": "Mark Wahlberg",
+          "role": "Bryce Dignam"
+        },
+        {
+          "name": "Martin Sheen",
+          "role": "Oliver Queenan"
+        },
+        {
+          "name": "Ray Winstone",
+          "role": "Arnold French"
+        }
+      ],
+      "properties": {
+        "genre": "Crime thriller, Drama, Crime",
+        "language": "English",
+        "director": "Martin Scorsese",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0407887"
+      },
+      "author": "Martin Scorsese",
+      "rows": [
+        "crime",
+        "thriller"
+      ],
+      "image": "the-departed.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Departed"
+    },
+    {
+      "name": "Heat",
+      "description": "A veteran LAPD detective hunts a meticulous professional thief planning one last score.",
+      "age": 16,
+      "time": "2h 51m",
+      "releaseDate": "1995-12-15",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Al Pacino",
+          "role": "Vincent Hanna"
+        },
+        {
+          "name": "Robert De Niro",
+          "role": "Neil McCauley"
+        },
+        {
+          "name": "Tom Sizemore",
+          "role": "Michael Cheritto"
+        },
+        {
+          "name": "Diane Venora",
+          "role": "Justine Hanna"
+        },
+        {
+          "name": "Amy Brenneman",
+          "role": "Eady"
+        },
+        {
+          "name": "Ashley Judd",
+          "role": "Charlene Shiherlis"
+        }
+      ],
+      "properties": {
+        "genre": "Epic, Thriller, Crime drama",
+        "language": "English",
+        "director": "Michael Mann",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0113277"
+      },
+      "author": "Michael Mann",
+      "rows": [
+        "crime",
+        "action"
+      ],
+      "image": "heat-1995-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heat_(1995_film)"
+    },
+    {
+      "name": "Joker",
+      "description": "Failed comedian Arthur Fleck descends into madness and violence in a crumbling Gotham City.",
+      "age": 16,
+      "time": "2h 2m",
+      "releaseDate": "2019-08-31",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Joaquin Phoenix",
+          "role": "Arthur Fleck / Joker"
+        },
+        {
+          "name": "Robert De Niro",
+          "role": "Murray Franklin"
+        },
+        {
+          "name": "Zazie Beetz",
+          "role": "Sophie Dumond"
+        },
+        {
+          "name": "Frances Conroy",
+          "role": "Penny Fleck"
+        }
+      ],
+      "properties": {
+        "genre": "Crime, Thriller, Drama",
+        "language": "English",
+        "director": "Todd Phillips",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt7286456"
+      },
+      "author": "Todd Phillips",
+      "rows": [
+        "crime",
+        "drama"
+      ],
+      "image": "joker-2019-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joker_(2019_film)"
+    },
+    {
+      "name": "The Wolf of Wall Street",
+      "description": "The true story of stockbroker Jordan Belfort's rise to wealth through fraud and excess, and his fall.",
+      "age": 16,
+      "time": "3h 0m",
+      "releaseDate": "2013-12-17",
+      "quality": "HD",
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Jordan Belfort"
+        },
+        {
+          "name": "Jonah Hill",
+          "role": "Donnie Azoff"
+        },
+        {
+          "name": "Margot Robbie",
+          "role": "Naomi Lapaglia"
+        },
+        {
+          "name": "Matthew McConaughey",
+          "role": "Mark Hanna"
+        },
+        {
+          "name": "Kyle Chandler",
+          "role": "Patrick Denham"
+        },
+        {
+          "name": "Rob Reiner",
+          "role": "Max Belfort"
+        }
+      ],
+      "properties": {
+        "genre": "Black comedy, Biographical, Crime",
+        "language": "English",
+        "director": "Martin Scorsese",
+        "country": "United States",
+        "rating": "R",
+        "imdb": "tt0993846"
+      },
+      "author": "Martin Scorsese",
+      "rows": [
+        "crime",
+        "comedy"
+      ],
+      "image": "the-wolf-of-wall-street-2013-film.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Wolf_of_Wall_Street_(2013_film)"
+    },
+    {
+      "name": "Baby Driver",
+      "description": "A young getaway driver who relies on music to beat his tinnitus is coerced into a heist doomed to fail.",
+      "age": 16,
+      "time": "1h 53m",
+      "releaseDate": "2017-03-11",
+      "quality": "4K",
+      "cast": [
+        {
+          "name": "Ansel Elgort",
+          "role": "Baby"
+        },
+        {
+          "name": "Kevin Spacey",
+          "role": "Doc"
+        },
+        {
+          "name": "Lily James",
+          "role": "Debora"
+        },
+        {
+          "name": "Jon Hamm",
+          "role": "Buddy"
+        },
+        {
+          "name": "Eiza González",
+          "role": ""
+        },
+        {
+          "name": "Jamie Foxx",
+          "role": "Bats"
+        }
+      ],
+      "properties": {
+        "genre": "Crime comedy, Action comedy, Adventure",
+        "language": "English",
+        "director": "Edgar Wright",
+        "country": "United Kingdom",
+        "rating": "R",
+        "imdb": "tt3890160"
+      },
+      "author": "Edgar Wright",
+      "rows": [
+        "action",
+        "crime"
+      ],
+      "image": "baby-driver.jpg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baby_Driver"
+    }
+  ]
+}

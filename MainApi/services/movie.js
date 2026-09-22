@@ -183,8 +183,8 @@ const getMoviesByPromotedCategories = async (userId) => {
     };
   });
 
-  // 7. Randomize the watched movies array
-  const shuffledWatchedMovies = recentlyWatchedMovies.sort(() => 0.5 - Math.random());
+  // 7. Keep the watched movies most-recent-first
+  const shuffledWatchedMovies = recentlyWatchedMovies.filter((entry) => entry.movieId);
 
   // 8. Create a special category for watched movies, ensuring categories are populated
   const watchedCategory = {
@@ -203,7 +203,12 @@ const getMoviesByPromotedCategories = async (userId) => {
 
 
 
+const getAllMovies = async () => {
+  return Movie.find({}).populate('categories', 'name promoted').sort({ _id: 1 }).exec();
+};
+
 module.exports = {
+  getAllMovies,
   createMovie,
   getMovieById,
   deleteMovieById,
